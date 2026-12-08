@@ -1,6 +1,6 @@
 {
   "target_url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-  "generated_at_utc": "2026-12-07T00:14:38Z",
+  "generated_at_utc": "2026-12-08T06:06:58Z",
   "page_title": "Home",
   "body_text_preview": "today December 2026 month week day list Sun Mon Tue Wed Thu Fri Sat 29 30 1 2 3 4 5 6a Waratah Masters Cycling Club 8:30a California Superbike School Australia 8:30a California Superbike School Australia 8:30a SMSP Track Day 8:30a Driving Solutions - Advanced Driver Training 8:30a Driving Solutions - 4WD Driver Training 8:30a Christian Autosports Club of Australia 8:30a HSRCA Summer Festival 2026 8:30a Driving Solutions - Defensive Driver Training 6p Night Drive for Learners - December 2026 6:30p Australian Drift Club 6:30p SMSP Night Sprint 8:30a SMSP Ride Days - MEGA 8:30a Driving Solutions - Trailer Towing Course 8:30a HSRCA Summer Festival 2026 8:30a Driving Solutions - Defensive Driver Training 6:30p Driving Solutions - Private Event 8:30a SMSP Ride Days - MEGA 8:30a HSRCA Summer Festival 2026 6:30p Driving Solutions - Skid & Slide 6:30p Australian Drift School 6:30p Tuned 6:30p Australian Drift School 6:30p Cranked Motorsports 6:30p St George Motorcycle Club - Summer Night Series 2026/2027 6 7 8 9 10 11 12 6a Waratah Masters Cycling Club 8:30a Anglo Motorsport - Formula Ford Experience 8:30a Driving Solutions - Supercar Ride Day - Private Event 8:30a Driving Solutions - EV Driver Training 8:30a Driving Solutions - 4WD Driver Training 8:30a Driving Solutions - Advanced Driver Training 8:30a Australian Drift School 8:30a Anglo Motorsport - Formula Ford Experience 8:30a Driving Solutions - Defensive Driver Training 6:30p SMSP Track Night 8:30a Driving Solutions - EV Driver Training 8:30a Longroup 6:30p Roll Racing Sydney 8:30a Australian Drift School 8:30a BMW Drivers Club NSW 8:30a Driving Solutions - Defensive Driver Training 6:30p Driving Solutions - Private Event 6:30p Longroup - Private Event 6:30p Roll Racing Sydney 8:30a Driving Solutions - 4WD Driver Training 8:30a BMW Drivers Club NSW 6:30p Driving Solutions - Private Event 6:30p SMSP Ride Night MEGA on South 8:30a SMSP Ride Days - MEGA 8:30a Driving Solutions - 4WD Driver Training 6:30p Drift Sydney 6:30p Drift Sydney 6:30p Tuned 13 14 15 16 17 18 19 8:30a Porsche Car Club 8:30a Driving Solutions - Private Event 8:30a Driving Solutions - Defensive Driver Training 8:30a Fastrack V8 Race Experience 8:30a Fastrack - Exotic Supercar Drive Experiences 8:30a SMSP Ride Days - MEGA 6:30p SMSP Track Night 8:30a Driving Solutions - Defensive Driver Training 6:30p Driving Solutions - Skid & Slide 8:30a Fastrack V8 Race Experience 8:30a Driving Solutions - Private Event 6:30p SMSP Ride Night MEGA 6:30p Drift Sydney 6:30p NIGHTSHIFT CARS // ARDC Members Social and Track Night - December 2026 6:30p Drift Sydney 6:30p SMSP Ride Night MEGA 20 21 22 23 24 25 26 8:30a Fastrack - Exotic Supercar Drive Experiences 8:30a Fastrack V8 Race Experience 6:30p Tuned 27 28 29 30 31 1 2 6:30p SMSP Ride Night 3 4 5 6 7 8 9 8:30a SMSP Ride Days 2p St. George Motorcycle Club 6:30p Drift Sydney 6:30p Drift Sydney 6:30p Tuned. Car Meet (South Amaroo Paddock) Home",
   "candidate_count": 3,
@@ -24,6 +24,129 @@
     }
   ],
   "network_json": [
+    {
+      "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/sfsites/aura?r=1&ui-self-service-components-profileMenu.ProfileMenu.getProfileMenuResponse=1",
+      "status": 200,
+      "data": {
+        "actions": [
+          {
+            "id": "63;a",
+            "state": "SUCCESS",
+            "returnValue": {
+              "userId": "0055i000005ct6c",
+              "userDisplayName": "Event_Calendar",
+              "photoUrl": "/eventcalendar/profilephoto/005/T",
+              "guestUser": true,
+              "delegatedAdmin": false,
+              "b2bCommerceSuperUser": false,
+              "accountSwitcherUser": false,
+              "communityWorkspacesLabel": "Experience Workspaces",
+              "messagesEnabled": true,
+              "communityManagementAccess": false,
+              "communityBuilderAccess": false,
+              "communitySetupAccess": false,
+              "communityManageUrl": "/eventcalendar/communitySetup/cwApp.app#/c/home",
+              "communityBuilderUrl": "/eventcalendar/sfsites/picasso/core/config/commeditor.jsp?siteId=0DM5i000000ozKX",
+              "communitySetupUrl": "https://ausrdc.my.salesforce.com/_ui/networks/setup/SetupNetworksPage"
+            },
+            "error": []
+          }
+        ],
+        "context": {
+          "mode": "PROD",
+          "app": "siteforce:communityApp",
+          "contextPath": "/eventcalendar/s/sfsites",
+          "pathPrefix": "/eventcalendar",
+          "fwuid": "ZjkyMTR4bndvTWpXNFdfN1kxVEkxdzdQNGVGdW05cG5QWGMteGxFREp0ZFExNS4zLjE2MDEx",
+          "mlr": 1,
+          "uad": 1,
+          "coos": 1,
+          "loaded": {
+            "APPLICATION@markup://siteforce:communityApp": "1946_4GtHMOOWK4LGSd__rgbUZA"
+          },
+          "globalValueProviders": [
+            {
+              "type": "$Global",
+              "values": {
+                "eswConfigDeveloperName": {
+                  "writable": true,
+                  "defaultValue": ""
+                },
+                "isVoiceOver": {
+                  "writable": true,
+                  "defaultValue": false
+                },
+                "setupAppContextId": {
+                  "writable": true,
+                  "defaultValue": ""
+                },
+                "density": {
+                  "writable": true,
+                  "defaultValue": ""
+                },
+                "srcdoc": {
+                  "writable": false,
+                  "defaultValue": false
+                },
+                "appContextId": {
+                  "writable": true,
+                  "defaultValue": ""
+                },
+                "dynamicTypeSize": {
+                  "writable": true,
+                  "defaultValue": ""
+                }
+              }
+            }
+          ],
+          "enableAccessChecks": true,
+          "apce": 1,
+          "dns": "c",
+          "ls": 1,
+          "lairn": [],
+          "laerc": [],
+          "lav": "68",
+          "ln": 1,
+          "lgef": [
+            "com.salesforce.locker.enableImmediateGlobalObjectPatching",
+            "com.salesforce.locker.enableTrustedTypesScript",
+            "com.salesforce.locker.walkRangeProtoChainForMethods",
+            "com.salesforce.locker.changesSince.258",
+            "com.salesforce.locker.changesSince.256",
+            "com.salesforce.locker.enabledChangesSince.256",
+            "com.salesforce.locker.temporaryGate",
+            "com.salesforce.locker.changesSince.262",
+            "com.salesforce.locker.enableSfdcLiveObject"
+          ],
+          "cfcsd": "https://a.static.lightning.force.com/aus58.sfdc-vwfla6",
+          "mna": {
+            "lightning": "interop"
+          },
+          "arse": 1,
+          "acaf": 1,
+          "icld": 1,
+          "ccv": "61233476",
+          "services": [
+            "markup://lightning:configProvider",
+            "markup://force:salesforceScopedModuleResolver",
+            "markup://force:ldsEngineCreator",
+            "markup://instrumentation:locatorService"
+          ]
+        },
+        "perfSummary": {
+          "version": "core",
+          "request": 51,
+          "actions": {
+            "63;a": {
+              "total": 34,
+              "db": 9
+            }
+          },
+          "actionsTotal": 34,
+          "overhead": 0
+        }
+      }
+    },
     {
       "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/sfsites/aura?r=2&ui-force-components-controllers-hostConfig.HostConfig.getConfigData=1",
       "status": 200,
@@ -301,9 +424,12 @@
                 "00K",
                 "0MI",
                 "7cX",
+                "1uq",
                 "2Vs",
                 "1SR",
+                "1uw",
                 "058",
+                "1ux",
                 "0P6",
                 "018",
                 "02Z",
@@ -339,12 +465,12 @@
           "app": "siteforce:communityApp",
           "contextPath": "/eventcalendar/s/sfsites",
           "pathPrefix": "/eventcalendar",
-          "fwuid": "ZjkyMTR4bndvTWpXNFdfN1kxVEkxd2tVMjdnTGFERUU2S3FfSVdrcU92bkExNS4zLjE2MDEx",
+          "fwuid": "ZjkyMTR4bndvTWpXNFdfN1kxVEkxdzdQNGVGdW05cG5QWGMteGxFREp0ZFExNS4zLjE2MDEx",
           "mlr": 1,
           "uad": 1,
           "coos": 1,
           "loaded": {
-            "APPLICATION@markup://siteforce:communityApp": "1919_p_UNHwnUfNHtXRD9ejXneg"
+            "APPLICATION@markup://siteforce:communityApp": "1946_4GtHMOOWK4LGSd__rgbUZA"
           },
           "globalValueProviders": [
             {
@@ -407,7 +533,7 @@
           "arse": 1,
           "acaf": 1,
           "icld": 1,
-          "ccv": "61155129",
+          "ccv": "61233476",
           "services": [
             "markup://lightning:configProvider",
             "markup://force:salesforceScopedModuleResolver",
@@ -417,137 +543,14 @@
         },
         "perfSummary": {
           "version": "core",
-          "request": 59,
+          "request": 33,
           "actions": {
             "75;a": {
-              "total": 25,
-              "db": 2
+              "total": 15,
+              "db": 1
             }
           },
-          "actionsTotal": 25,
-          "overhead": 0
-        }
-      }
-    },
-    {
-      "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/sfsites/aura?r=1&ui-self-service-components-profileMenu.ProfileMenu.getProfileMenuResponse=1",
-      "status": 200,
-      "data": {
-        "actions": [
-          {
-            "id": "63;a",
-            "state": "SUCCESS",
-            "returnValue": {
-              "userId": "0055i000005ct6c",
-              "userDisplayName": "Event_Calendar",
-              "photoUrl": "/eventcalendar/profilephoto/005/T",
-              "guestUser": true,
-              "delegatedAdmin": false,
-              "b2bCommerceSuperUser": false,
-              "accountSwitcherUser": false,
-              "communityWorkspacesLabel": "Experience Workspaces",
-              "messagesEnabled": true,
-              "communityManagementAccess": false,
-              "communityBuilderAccess": false,
-              "communitySetupAccess": false,
-              "communityManageUrl": "/eventcalendar/communitySetup/cwApp.app#/c/home",
-              "communityBuilderUrl": "/eventcalendar/sfsites/picasso/core/config/commeditor.jsp?siteId=0DM5i000000ozKX",
-              "communitySetupUrl": "https://ausrdc.my.salesforce.com/_ui/networks/setup/SetupNetworksPage"
-            },
-            "error": []
-          }
-        ],
-        "context": {
-          "mode": "PROD",
-          "app": "siteforce:communityApp",
-          "contextPath": "/eventcalendar/s/sfsites",
-          "pathPrefix": "/eventcalendar",
-          "fwuid": "ZjkyMTR4bndvTWpXNFdfN1kxVEkxd2tVMjdnTGFERUU2S3FfSVdrcU92bkExNS4zLjE2MDEx",
-          "mlr": 1,
-          "uad": 1,
-          "coos": 1,
-          "loaded": {
-            "APPLICATION@markup://siteforce:communityApp": "1919_p_UNHwnUfNHtXRD9ejXneg"
-          },
-          "globalValueProviders": [
-            {
-              "type": "$Global",
-              "values": {
-                "eswConfigDeveloperName": {
-                  "writable": true,
-                  "defaultValue": ""
-                },
-                "isVoiceOver": {
-                  "writable": true,
-                  "defaultValue": false
-                },
-                "setupAppContextId": {
-                  "writable": true,
-                  "defaultValue": ""
-                },
-                "density": {
-                  "writable": true,
-                  "defaultValue": ""
-                },
-                "srcdoc": {
-                  "writable": false,
-                  "defaultValue": false
-                },
-                "appContextId": {
-                  "writable": true,
-                  "defaultValue": ""
-                },
-                "dynamicTypeSize": {
-                  "writable": true,
-                  "defaultValue": ""
-                }
-              }
-            }
-          ],
-          "enableAccessChecks": true,
-          "apce": 1,
-          "dns": "c",
-          "ls": 1,
-          "lairn": [],
-          "laerc": [],
-          "lav": "68",
-          "ln": 1,
-          "lgef": [
-            "com.salesforce.locker.enableImmediateGlobalObjectPatching",
-            "com.salesforce.locker.enableTrustedTypesScript",
-            "com.salesforce.locker.walkRangeProtoChainForMethods",
-            "com.salesforce.locker.changesSince.258",
-            "com.salesforce.locker.changesSince.256",
-            "com.salesforce.locker.enabledChangesSince.256",
-            "com.salesforce.locker.temporaryGate",
-            "com.salesforce.locker.changesSince.262",
-            "com.salesforce.locker.enableSfdcLiveObject"
-          ],
-          "cfcsd": "https://a.static.lightning.force.com/aus58.sfdc-vwfla6",
-          "mna": {
-            "lightning": "interop"
-          },
-          "arse": 1,
-          "acaf": 1,
-          "icld": 1,
-          "ccv": "61155129",
-          "services": [
-            "markup://lightning:configProvider",
-            "markup://force:salesforceScopedModuleResolver",
-            "markup://force:ldsEngineCreator",
-            "markup://instrumentation:locatorService"
-          ]
-        },
-        "perfSummary": {
-          "version": "core",
-          "request": 76,
-          "actions": {
-            "63;a": {
-              "total": 44,
-              "db": 17
-            }
-          },
-          "actionsTotal": 44,
+          "actionsTotal": 15,
           "overhead": 0
         }
       }
@@ -587,12 +590,12 @@
           "app": "siteforce:communityApp",
           "contextPath": "/eventcalendar/s/sfsites",
           "pathPrefix": "/eventcalendar",
-          "fwuid": "ZjkyMTR4bndvTWpXNFdfN1kxVEkxd2tVMjdnTGFERUU2S3FfSVdrcU92bkExNS4zLjE2MDEx",
+          "fwuid": "ZjkyMTR4bndvTWpXNFdfN1kxVEkxdzdQNGVGdW05cG5QWGMteGxFREp0ZFExNS4zLjE2MDEx",
           "mlr": 1,
           "uad": 1,
           "coos": 1,
           "loaded": {
-            "APPLICATION@markup://siteforce:communityApp": "1919_p_UNHwnUfNHtXRD9ejXneg"
+            "APPLICATION@markup://siteforce:communityApp": "1946_4GtHMOOWK4LGSd__rgbUZA"
           },
           "globalValueProviders": [
             {
@@ -655,7 +658,7 @@
           "arse": 1,
           "acaf": 1,
           "icld": 1,
-          "ccv": "61155129",
+          "ccv": "61233476",
           "services": [
             "markup://lightning:configProvider",
             "markup://force:salesforceScopedModuleResolver",
@@ -665,14 +668,14 @@
         },
         "perfSummary": {
           "version": "core",
-          "request": 482,
+          "request": 305,
           "actions": {
             "59;a": {
-              "total": 420,
-              "db": 23
+              "total": 267,
+              "db": 19
             }
           },
-          "actionsTotal": 420,
+          "actionsTotal": 267,
           "overhead": 0
         }
       }
@@ -697,12 +700,12 @@
           "app": "siteforce:communityApp",
           "contextPath": "/eventcalendar/s/sfsites",
           "pathPrefix": "/eventcalendar",
-          "fwuid": "ZjkyMTR4bndvTWpXNFdfN1kxVEkxd2tVMjdnTGFERUU2S3FfSVdrcU92bkExNS4zLjE2MDEx",
+          "fwuid": "ZjkyMTR4bndvTWpXNFdfN1kxVEkxdzdQNGVGdW05cG5QWGMteGxFREp0ZFExNS4zLjE2MDEx",
           "mlr": 1,
           "uad": 1,
           "coos": 1,
           "loaded": {
-            "APPLICATION@markup://siteforce:communityApp": "1919_p_UNHwnUfNHtXRD9ejXneg"
+            "APPLICATION@markup://siteforce:communityApp": "1946_4GtHMOOWK4LGSd__rgbUZA"
           },
           "globalValueProviders": [
             {
@@ -765,7 +768,7 @@
           "arse": 1,
           "acaf": 1,
           "icld": 1,
-          "ccv": "61155129",
+          "ccv": "61233476",
           "services": [
             "markup://lightning:configProvider",
             "markup://force:salesforceScopedModuleResolver",
@@ -775,14 +778,14 @@
         },
         "perfSummary": {
           "version": "core",
-          "request": 372,
+          "request": 349,
           "actions": {
             "98;a": {
-              "total": 336,
-              "db": 98
+              "total": 295,
+              "db": 95
             }
           },
-          "actionsTotal": 336,
+          "actionsTotal": 295,
           "overhead": 0
         }
       }
@@ -804,12 +807,12 @@
           "app": "siteforce:communityApp",
           "contextPath": "/eventcalendar/s/sfsites",
           "pathPrefix": "/eventcalendar",
-          "fwuid": "ZjkyMTR4bndvTWpXNFdfN1kxVEkxd2tVMjdnTGFERUU2S3FfSVdrcU92bkExNS4zLjE2MDEx",
+          "fwuid": "ZjkyMTR4bndvTWpXNFdfN1kxVEkxdzdQNGVGdW05cG5QWGMteGxFREp0ZFExNS4zLjE2MDEx",
           "mlr": 1,
           "uad": 1,
           "coos": 1,
           "loaded": {
-            "APPLICATION@markup://siteforce:communityApp": "1919_p_UNHwnUfNHtXRD9ejXneg"
+            "APPLICATION@markup://siteforce:communityApp": "1946_4GtHMOOWK4LGSd__rgbUZA"
           },
           "globalValueProviders": [
             {
@@ -872,7 +875,7 @@
           "arse": 1,
           "acaf": 1,
           "icld": 1,
-          "ccv": "61155129",
+          "ccv": "61233476",
           "services": [
             "markup://lightning:configProvider",
             "markup://force:salesforceScopedModuleResolver",
@@ -882,7 +885,7 @@
         },
         "perfSummary": {
           "version": "core",
-          "request": 28,
+          "request": 23,
           "actions": {
             "109;a": {
               "total": 0,
@@ -926,12 +929,12 @@
           "app": "siteforce:communityApp",
           "contextPath": "/eventcalendar/s/sfsites",
           "pathPrefix": "/eventcalendar",
-          "fwuid": "ZjkyMTR4bndvTWpXNFdfN1kxVEkxd2tVMjdnTGFERUU2S3FfSVdrcU92bkExNS4zLjE2MDEx",
+          "fwuid": "ZjkyMTR4bndvTWpXNFdfN1kxVEkxdzdQNGVGdW05cG5QWGMteGxFREp0ZFExNS4zLjE2MDEx",
           "mlr": 1,
           "uad": 1,
           "coos": 1,
           "loaded": {
-            "APPLICATION@markup://siteforce:communityApp": "1919_p_UNHwnUfNHtXRD9ejXneg"
+            "APPLICATION@markup://siteforce:communityApp": "1946_4GtHMOOWK4LGSd__rgbUZA"
           },
           "globalValueProviders": [
             {
@@ -994,7 +997,7 @@
           "arse": 1,
           "acaf": 1,
           "icld": 1,
-          "ccv": "61155129",
+          "ccv": "61233476",
           "services": [
             "markup://lightning:configProvider",
             "markup://force:salesforceScopedModuleResolver",
@@ -1004,14 +1007,14 @@
         },
         "perfSummary": {
           "version": "core",
-          "request": 213,
+          "request": 103,
           "actions": {
             "107;a": {
-              "total": 52,
-              "db": 6
+              "total": 28,
+              "db": 4
             }
           },
-          "actionsTotal": 52,
+          "actionsTotal": 28,
           "overhead": 0
         }
       }
