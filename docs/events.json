@@ -1,16 +1,5 @@
 [
   {
-    "uid": "e8bfa373f2eae54a992cafeb@smsp-calendar.akumarau",
-    "title": "Driving Solutions - 4WD Driver Training",
-    "start": "2026-11-01T08:30",
-    "end": "2026-11-01T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "4WD Track",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "17870802e6467d1bb71c276d@smsp-calendar.akumarau",
     "title": "SMSP Ride Days - MEGA",
     "start": "2026-11-01T08:30",
@@ -29,6 +18,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "e8bfa373f2eae54a992cafeb@smsp-calendar.akumarau",
+    "title": "Driving Solutions - 4WD Driver Training",
+    "start": "2026-11-01T08:30",
+    "end": "2026-11-01T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "4WD Track",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -99,28 +99,6 @@
     "source_text": ""
   },
   {
-    "uid": "c6c25724a8f9b8c31039c70a@smsp-calendar.akumarau",
-    "title": "Anglo Motorsport - Formula Ford Experience",
-    "start": "2026-11-06T08:30",
-    "end": "2026-11-06T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Amaroo (South)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "a56a8c37ad8faf4f08d91e07@smsp-calendar.akumarau",
-    "title": "Driving Solutions - 4WD Driver Training Private",
-    "start": "2026-11-06T08:30",
-    "end": "2026-11-06T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "4WD Track",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "fc1284c4d64769a28e05e90c@smsp-calendar.akumarau",
     "title": "Driving Solutions - Advanced Driver Training",
     "start": "2026-11-06T08:30",
@@ -143,6 +121,28 @@
     "source_text": ""
   },
   {
+    "uid": "c6c25724a8f9b8c31039c70a@smsp-calendar.akumarau",
+    "title": "Anglo Motorsport - Formula Ford Experience",
+    "start": "2026-11-06T08:30",
+    "end": "2026-11-06T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Amaroo (South)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "a56a8c37ad8faf4f08d91e07@smsp-calendar.akumarau",
+    "title": "Driving Solutions - 4WD Driver Training Private",
+    "start": "2026-11-06T08:30",
+    "end": "2026-11-06T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "4WD Track",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "f1af0dc31625aef02ed58c39@smsp-calendar.akumarau",
     "title": "St George Motorcycle Club - Summer Night Series 2026/2027",
     "start": "2026-11-06T18:30",
@@ -150,17 +150,6 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "ae8f91fd5bc9b2a360e4815b@smsp-calendar.akumarau",
-    "title": "Australian Drift School",
-    "start": "2026-11-07T08:30",
-    "end": "2026-11-07T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Circuit, Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -198,6 +187,17 @@
     "source_text": ""
   },
   {
+    "uid": "ae8f91fd5bc9b2a360e4815b@smsp-calendar.akumarau",
+    "title": "Australian Drift School",
+    "start": "2026-11-07T08:30",
+    "end": "2026-11-07T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Circuit, Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "37cd301462d26cc003418e40@smsp-calendar.akumarau",
     "title": "Road and Track Drivers Club - RTDC",
     "start": "2026-11-07T18:30",
@@ -216,17 +216,6 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "ea5b0b667a1da30c097d0412@smsp-calendar.akumarau",
-    "title": "Mazda MX-5 Club of NSW",
-    "start": "2026-11-08T08:30",
-    "end": "2026-11-08T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -260,6 +249,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "4WD Track",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "ea5b0b667a1da30c097d0412@smsp-calendar.akumarau",
+    "title": "Mazda MX-5 Club of NSW",
+    "start": "2026-11-08T08:30",
+    "end": "2026-11-08T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -451,17 +451,6 @@
     "source_text": ""
   },
   {
-    "uid": "c9833a64a56488bc650a7f6f@smsp-calendar.akumarau",
-    "title": "SMSP Ride Days - MEGA",
-    "start": "2026-11-22T08:30",
-    "end": "2026-11-22T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "069c867925b887e1feb4968c@smsp-calendar.akumarau",
     "title": "Porsche Car Club",
     "start": "2026-11-22T08:30",
@@ -469,6 +458,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "c9833a64a56488bc650a7f6f@smsp-calendar.akumarau",
+    "title": "SMSP Ride Days - MEGA",
+    "start": "2026-11-22T08:30",
+    "end": "2026-11-22T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -517,17 +517,6 @@
     "source_text": ""
   },
   {
-    "uid": "a1786e62ce7215d521a3d5f1@smsp-calendar.akumarau",
-    "title": "Driving Solutions - 4WD Driver Training",
-    "start": "2026-11-28T08:30",
-    "end": "2026-11-28T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "4WD Track",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "7f4cab5c4a854e6e58d68a80@smsp-calendar.akumarau",
     "title": "HSRCA Summer Festival 2026",
     "start": "2026-11-28T08:30",
@@ -535,6 +524,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP), Skid Circuit, Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "a1786e62ce7215d521a3d5f1@smsp-calendar.akumarau",
+    "title": "Driving Solutions - 4WD Driver Training",
+    "start": "2026-11-28T08:30",
+    "end": "2026-11-28T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "4WD Track",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -660,17 +660,6 @@
     "source_text": ""
   },
   {
-    "uid": "f2824ce79501058195e99e6c@smsp-calendar.akumarau",
-    "title": "SMSP Ride Days - MEGA",
-    "start": "2026-12-04T08:30",
-    "end": "2026-12-04T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "f53447cafd1289ab3aa1e313@smsp-calendar.akumarau",
     "title": "Driving Solutions - 4WD Driver Training",
     "start": "2026-12-04T08:30",
@@ -678,6 +667,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "4WD Track",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "f2824ce79501058195e99e6c@smsp-calendar.akumarau",
+    "title": "SMSP Ride Days - MEGA",
+    "start": "2026-12-04T08:30",
+    "end": "2026-12-04T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -704,13 +704,13 @@
     "source_text": ""
   },
   {
-    "uid": "39e6354d3e4db2a5ac340442@smsp-calendar.akumarau",
-    "title": "Driving Solutions - Trailer Towing Course",
+    "uid": "35a6b0700c54e756f6ee4e01@smsp-calendar.akumarau",
+    "title": "SMSP Ride Days - MEGA",
     "start": "2026-12-05T08:30",
     "end": "2026-12-05T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Circuit",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -726,13 +726,13 @@
     "source_text": ""
   },
   {
-    "uid": "35a6b0700c54e756f6ee4e01@smsp-calendar.akumarau",
-    "title": "SMSP Ride Days - MEGA",
+    "uid": "39e6354d3e4db2a5ac340442@smsp-calendar.akumarau",
+    "title": "Driving Solutions - Trailer Towing Course",
     "start": "2026-12-05T08:30",
     "end": "2026-12-05T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
+    "location": "Skid Circuit",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -781,17 +781,6 @@
     "source_text": ""
   },
   {
-    "uid": "60efd40fc3ac1c7208e3c1bb@smsp-calendar.akumarau",
-    "title": "BMW Drivers Club NSW",
-    "start": "2026-12-06T08:30",
-    "end": "2026-12-06T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Druitt (North), Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "e97691afc4d5ee08a83aca6d@smsp-calendar.akumarau",
     "title": "Driving Solutions - 4WD Driver Training",
     "start": "2026-12-06T08:30",
@@ -810,6 +799,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Amaroo (South)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "60efd40fc3ac1c7208e3c1bb@smsp-calendar.akumarau",
+    "title": "BMW Drivers Club NSW",
+    "start": "2026-12-06T08:30",
+    "end": "2026-12-06T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Druitt (North), Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -891,17 +891,6 @@
     "source_text": ""
   },
   {
-    "uid": "dc7f92efd3e05831309b1a04@smsp-calendar.akumarau",
-    "title": "Driving Solutions - 4WD Driver Training",
-    "start": "2026-12-10T08:30",
-    "end": "2026-12-10T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "4WD Track",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "8651dcba6ad2af4c3c228628@smsp-calendar.akumarau",
     "title": "Longroup",
     "start": "2026-12-10T08:30",
@@ -909,6 +898,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "dc7f92efd3e05831309b1a04@smsp-calendar.akumarau",
+    "title": "Driving Solutions - 4WD Driver Training",
+    "start": "2026-12-10T08:30",
+    "end": "2026-12-10T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "4WD Track",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -968,17 +968,6 @@
     "source_text": ""
   },
   {
-    "uid": "24e41b7fb0a7c1d5a79267f9@smsp-calendar.akumarau",
-    "title": "Australian Drift School",
-    "start": "2026-12-12T08:30",
-    "end": "2026-12-12T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Circuit, Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "b794c4c0b7e300f2b5919272@smsp-calendar.akumarau",
     "title": "Driving Solutions - 4WD Driver Training",
     "start": "2026-12-12T08:30",
@@ -986,6 +975,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "4WD Track",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "24e41b7fb0a7c1d5a79267f9@smsp-calendar.akumarau",
+    "title": "Australian Drift School",
+    "start": "2026-12-12T08:30",
+    "end": "2026-12-12T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Circuit, Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -1012,17 +1012,6 @@
     "source_text": ""
   },
   {
-    "uid": "df6f7389f1ad48311d093e2d@smsp-calendar.akumarau",
-    "title": "SMSP Ride Days - MEGA",
-    "start": "2026-12-13T08:30",
-    "end": "2026-12-13T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "eff2b5eb019e9d0226343c38@smsp-calendar.akumarau",
     "title": "Porsche Car Club",
     "start": "2026-12-13T08:30",
@@ -1030,6 +1019,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "df6f7389f1ad48311d093e2d@smsp-calendar.akumarau",
+    "title": "SMSP Ride Days - MEGA",
+    "start": "2026-12-13T08:30",
+    "end": "2026-12-13T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -1056,17 +1056,6 @@
     "source_text": ""
   },
   {
-    "uid": "34e4bb9cd3befdc6dc456b31@smsp-calendar.akumarau",
-    "title": "Driving Solutions - Defensive Driver Training",
-    "start": "2026-12-17T08:30",
-    "end": "2026-12-17T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Circuit, Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "9d666ab762bffc44594533f9@smsp-calendar.akumarau",
     "title": "Driving Solutions - Private Event",
     "start": "2026-12-17T08:30",
@@ -1074,6 +1063,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "34e4bb9cd3befdc6dc456b31@smsp-calendar.akumarau",
+    "title": "Driving Solutions - Defensive Driver Training",
+    "start": "2026-12-17T08:30",
+    "end": "2026-12-17T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Circuit, Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -1166,17 +1166,6 @@
     "source_text": ""
   },
   {
-    "uid": "2f21283b75f6ddf60ecc4062@smsp-calendar.akumarau",
-    "title": "Fastrack - Exotic Supercar Drive Experiences",
-    "start": "2026-12-20T08:30",
-    "end": "2026-12-20T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Amaroo (South)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "abf703cfa9957532a867ef8e@smsp-calendar.akumarau",
     "title": "Fastrack V8 Race Experience",
     "start": "2026-12-20T08:30",
@@ -1184,6 +1173,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Druitt (North)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "2f21283b75f6ddf60ecc4062@smsp-calendar.akumarau",
+    "title": "Fastrack - Exotic Supercar Drive Experiences",
+    "start": "2026-12-20T08:30",
+    "end": "2026-12-20T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Amaroo (South)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -1232,17 +1232,6 @@
     "source_text": ""
   },
   {
-    "uid": "82741b014d0174abfb1d7e3b@smsp-calendar.akumarau",
-    "title": "Drift Sydney",
-    "start": "2027-01-09T18:30",
-    "end": "2027-01-09T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Circuit, Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "942f73b973c390d1cdcfcb1b@smsp-calendar.akumarau",
     "title": "Tuned. Car Meet (South Amaroo Paddock)",
     "start": "2027-01-09T18:30",
@@ -1250,6 +1239,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Amaroo (South)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "82741b014d0174abfb1d7e3b@smsp-calendar.akumarau",
+    "title": "Drift Sydney",
+    "start": "2027-01-09T18:30",
+    "end": "2027-01-09T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Circuit, Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -1441,17 +1441,6 @@
     "source_text": ""
   },
   {
-    "uid": "b8141f38e2a15e015cf63178@smsp-calendar.akumarau",
-    "title": "Impreza WRX Club Inc.",
-    "start": "2027-01-31T08:30",
-    "end": "2027-01-31T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "ff8bf44125b20a5fa60d4bf8@smsp-calendar.akumarau",
     "title": "Driving Solutions - 4WD Driver Training",
     "start": "2027-01-31T08:30",
@@ -1459,6 +1448,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "4WD Track",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "b8141f38e2a15e015cf63178@smsp-calendar.akumarau",
+    "title": "Impreza WRX Club Inc.",
+    "start": "2027-01-31T08:30",
+    "end": "2027-01-31T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -1540,6 +1540,17 @@
     "source_text": ""
   },
   {
+    "uid": "8b88d82bd076cd27ee5b33d7@smsp-calendar.akumarau",
+    "title": "St. George Motorcycle Club",
+    "start": "2027-02-05T18:30",
+    "end": "2027-02-05T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "d6d60f72848fe88ec6509e80@smsp-calendar.akumarau",
     "title": "Driving Solutions - Skid & Slide",
     "start": "2027-02-05T18:30",
@@ -1551,13 +1562,13 @@
     "source_text": ""
   },
   {
-    "uid": "8b88d82bd076cd27ee5b33d7@smsp-calendar.akumarau",
-    "title": "St. George Motorcycle Club",
-    "start": "2027-02-05T18:30",
-    "end": "2027-02-05T22:30",
+    "uid": "f4ccbca1863d10f32c9fd94c@smsp-calendar.akumarau",
+    "title": "Christian Autosports Club of Australia",
+    "start": "2027-02-06T08:30",
+    "end": "2027-02-06T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -1584,13 +1595,13 @@
     "source_text": ""
   },
   {
-    "uid": "f4ccbca1863d10f32c9fd94c@smsp-calendar.akumarau",
-    "title": "Christian Autosports Club of Australia",
-    "start": "2027-02-06T08:30",
-    "end": "2027-02-06T16:30",
+    "uid": "ebc7412d80dadcf44d20226d@smsp-calendar.akumarau",
+    "title": "Drift School Australia",
+    "start": "2027-02-06T18:30",
+    "end": "2027-02-06T22:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
+    "location": "Skid Circuit, Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -1606,21 +1617,21 @@
     "source_text": ""
   },
   {
-    "uid": "ebc7412d80dadcf44d20226d@smsp-calendar.akumarau",
-    "title": "Drift School Australia",
-    "start": "2027-02-06T18:30",
-    "end": "2027-02-06T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Circuit, Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "1b4f892ba45e0b6a21c8bf56@smsp-calendar.akumarau",
     "title": "Waratah Masters Cycling Club",
     "start": "2027-02-07T06:00",
     "end": "2027-02-07T08:00",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "557ede7b22dd172e998048db@smsp-calendar.akumarau",
+    "title": "SMSP Ride Days",
+    "start": "2027-02-07T08:30",
+    "end": "2027-02-07T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
@@ -1635,17 +1646,6 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "557ede7b22dd172e998048db@smsp-calendar.akumarau",
-    "title": "SMSP Ride Days",
-    "start": "2027-02-07T08:30",
-    "end": "2027-02-07T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -1738,30 +1738,8 @@
     "source_text": ""
   },
   {
-    "uid": "e27fb83d928b159363aaa82e@smsp-calendar.akumarau",
-    "title": "SMSP Ride Days",
-    "start": "2027-02-11T08:30",
-    "end": "2027-02-11T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "e8f8b3b071c711b6d9e50911@smsp-calendar.akumarau",
-    "title": "SMSP Ride Night",
-    "start": "2027-02-11T18:30",
-    "end": "2027-02-11T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "38af11fd47139c79111293b8@smsp-calendar.akumarau",
-    "title": "SMSP Ride Days",
+    "uid": "5c6b017379f027fc612fa6c7@smsp-calendar.akumarau",
+    "title": "Test and Tune: ARDC Private Practice",
     "start": "2027-02-12T08:30",
     "end": "2027-02-12T16:30",
     "all_day": false,
@@ -1793,17 +1771,6 @@
     "source_text": ""
   },
   {
-    "uid": "dc5b0e605db23cfc1d90c994@smsp-calendar.akumarau",
-    "title": "South Circuit SMSP Ride Night",
-    "start": "2027-02-13T18:30",
-    "end": "2027-02-13T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Amaroo (South)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "526283da2923c7aa23a7bc07@smsp-calendar.akumarau",
     "title": "Drift Sydney",
     "start": "2027-02-13T18:30",
@@ -1811,6 +1778,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Circuit, Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "dc5b0e605db23cfc1d90c994@smsp-calendar.akumarau",
+    "title": "South Circuit SMSP Ride Night",
+    "start": "2027-02-13T18:30",
+    "end": "2027-02-13T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Amaroo (South)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -2002,17 +1980,6 @@
     "source_text": ""
   },
   {
-    "uid": "7827f938901021f1030c9aa4@smsp-calendar.akumarau",
-    "title": "Fastrack Experiences - V8 Racecars",
-    "start": "2027-02-21T08:30",
-    "end": "2027-02-21T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Druitt (North)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "0567104ac6618b791a01095a@smsp-calendar.akumarau",
     "title": "Drift School Australia",
     "start": "2027-02-21T08:30",
@@ -2020,6 +1987,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Circuit, Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "7827f938901021f1030c9aa4@smsp-calendar.akumarau",
+    "title": "Fastrack Experiences - V8 Racecars",
+    "start": "2027-02-21T08:30",
+    "end": "2027-02-21T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Druitt (North)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -2288,17 +2266,6 @@
     "source_text": ""
   },
   {
-    "uid": "8cb046239bdb7570f99857ff@smsp-calendar.akumarau",
-    "title": "Driving Solutions - Skid & Slide",
-    "start": "2027-03-12T18:30",
-    "end": "2027-03-12T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "d25a00df077eb1022415e7d3@smsp-calendar.akumarau",
     "title": "SMSP Ride Night",
     "start": "2027-03-12T18:30",
@@ -2310,13 +2277,13 @@
     "source_text": ""
   },
   {
-    "uid": "29a6d120464feb6f4bf1b02f@smsp-calendar.akumarau",
-    "title": "Anglo Racing Academy - Formula Ford Experience",
-    "start": "2027-03-13T08:30",
-    "end": "2027-03-13T16:30",
+    "uid": "8cb046239bdb7570f99857ff@smsp-calendar.akumarau",
+    "title": "Driving Solutions - Skid & Slide",
+    "start": "2027-03-12T18:30",
+    "end": "2027-03-12T22:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Amaroo (South)",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -2332,6 +2299,17 @@
     "source_text": ""
   },
   {
+    "uid": "29a6d120464feb6f4bf1b02f@smsp-calendar.akumarau",
+    "title": "Anglo Racing Academy - Formula Ford Experience",
+    "start": "2027-03-13T08:30",
+    "end": "2027-03-13T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Amaroo (South)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "f23be3edd9b594a8fd0bd52f@smsp-calendar.akumarau",
     "title": "Fastrack Experiences - V8 Racecars",
     "start": "2027-03-13T08:30",
@@ -2339,6 +2317,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Druitt (North)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "239b664db3e75b73e9bf4770@smsp-calendar.akumarau",
+    "title": "Drift Sydney",
+    "start": "2027-03-13T18:30",
+    "end": "2027-03-13T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Amaroo (South), Skid Circuit",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -2354,13 +2343,24 @@
     "source_text": ""
   },
   {
-    "uid": "239b664db3e75b73e9bf4770@smsp-calendar.akumarau",
-    "title": "Drift Sydney",
-    "start": "2027-03-13T18:30",
-    "end": "2027-03-13T22:30",
+    "uid": "cb1ce5ad3cc689e0e5c1e842@smsp-calendar.akumarau",
+    "title": "Driving Solutions - 4WD Driver Training",
+    "start": "2027-03-14T08:30",
+    "end": "2027-03-14T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Amaroo (South), Skid Circuit",
+    "location": "4WD Track",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "9e66d6b4df0e01a076118472@smsp-calendar.akumarau",
+    "title": "Sprite Car Club of Australia",
+    "start": "2027-03-14T08:30",
+    "end": "2027-03-14T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Amaroo (South)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -2383,28 +2383,6 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Druitt (North)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "9e66d6b4df0e01a076118472@smsp-calendar.akumarau",
-    "title": "Sprite Car Club of Australia",
-    "start": "2027-03-14T08:30",
-    "end": "2027-03-14T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Amaroo (South)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "cb1ce5ad3cc689e0e5c1e842@smsp-calendar.akumarau",
-    "title": "Driving Solutions - 4WD Driver Training",
-    "start": "2027-03-14T08:30",
-    "end": "2027-03-14T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "4WD Track",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -2486,17 +2464,6 @@
     "source_text": ""
   },
   {
-    "uid": "f205d85427b143a9c731e96d@smsp-calendar.akumarau",
-    "title": "Mazda MX-5 Club of NSW",
-    "start": "2027-03-21T08:30",
-    "end": "2027-03-21T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "93b40c2f0a76f646b99783fa@smsp-calendar.akumarau",
     "title": "NSW Road Racing Club",
     "start": "2027-03-21T08:30",
@@ -2504,6 +2471,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "f205d85427b143a9c731e96d@smsp-calendar.akumarau",
+    "title": "Mazda MX-5 Club of NSW",
+    "start": "2027-03-21T08:30",
+    "end": "2027-03-21T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -2519,17 +2497,6 @@
     "source_text": ""
   },
   {
-    "uid": "ddbc39e4d0814adcdae6332a@smsp-calendar.akumarau",
-    "title": "Tuned. X - Drift Academy",
-    "start": "2027-03-21T18:30",
-    "end": "2027-03-21T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "efc8fab560d1a35ba744e9d5@smsp-calendar.akumarau",
     "title": "Driven Project Australia",
     "start": "2027-03-21T18:30",
@@ -2537,6 +2504,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "ddbc39e4d0814adcdae6332a@smsp-calendar.akumarau",
+    "title": "Tuned. X - Drift Academy",
+    "start": "2027-03-21T18:30",
+    "end": "2027-03-21T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -2684,17 +2662,6 @@
     "source_text": ""
   },
   {
-    "uid": "a4b6720aeb7d26cbd0cdde3b@smsp-calendar.akumarau",
-    "title": "Private Event",
-    "start": "2027-04-03T08:30",
-    "end": "2027-04-03T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "5cc3e75172c23841f0179fbe@smsp-calendar.akumarau",
     "title": "SMSP Ride Days",
     "start": "2027-04-03T08:30",
@@ -2702,6 +2669,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "a4b6720aeb7d26cbd0cdde3b@smsp-calendar.akumarau",
+    "title": "Private Event",
+    "start": "2027-04-03T08:30",
+    "end": "2027-04-03T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -2717,17 +2695,6 @@
     "source_text": ""
   },
   {
-    "uid": "7d189b3e7056f309f3804fa7@smsp-calendar.akumarau",
-    "title": "Tuned. JDM FESTIVAL 2027",
-    "start": "2027-04-03T18:30",
-    "end": "2027-04-03T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "e226628adc4fd52ecaebb78e@smsp-calendar.akumarau",
     "title": "Drift Sydney",
     "start": "2027-04-03T18:30",
@@ -2735,6 +2702,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP), Skid Circuit",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "7d189b3e7056f309f3804fa7@smsp-calendar.akumarau",
+    "title": "Tuned. JDM FESTIVAL 2027",
+    "start": "2027-04-03T18:30",
+    "end": "2027-04-03T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -2827,17 +2805,6 @@
     "source_text": ""
   },
   {
-    "uid": "ca18f6c0c43b476bb01a98f2@smsp-calendar.akumarau",
-    "title": "Hi-Tec SuperSeries 2027",
-    "start": "2027-04-10T08:30",
-    "end": "2027-04-10T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "1b78c965106accc51663d89b@smsp-calendar.akumarau",
     "title": "Road and Track Drivers Club - RTDC",
     "start": "2027-04-10T08:30",
@@ -2845,6 +2812,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "ca18f6c0c43b476bb01a98f2@smsp-calendar.akumarau",
+    "title": "Hi-Tec SuperSeries 2027",
+    "start": "2027-04-10T08:30",
+    "end": "2027-04-10T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -2882,17 +2860,6 @@
     "source_text": ""
   },
   {
-    "uid": "8cdd7b5b4ebe5f1cdaf2a5fe@smsp-calendar.akumarau",
-    "title": "Mazda MX-5 Club of NSW",
-    "start": "2027-04-11T08:30",
-    "end": "2027-04-11T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "6796424584aa022c786c5aae@smsp-calendar.akumarau",
     "title": "Porsche Club NSW",
     "start": "2027-04-11T08:30",
@@ -2900,6 +2867,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Amaroo (South)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "8cdd7b5b4ebe5f1cdaf2a5fe@smsp-calendar.akumarau",
+    "title": "Mazda MX-5 Club of NSW",
+    "start": "2027-04-11T08:30",
+    "end": "2027-04-11T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -2959,17 +2937,6 @@
     "source_text": ""
   },
   {
-    "uid": "dc0a7bd60ac764ae9ae0cfd2@smsp-calendar.akumarau",
-    "title": "Driving Solutions - Skid & Slide",
-    "start": "2027-04-16T18:30",
-    "end": "2027-04-16T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "80d441bff8c7b0a1ed6d161a@smsp-calendar.akumarau",
     "title": "SMSP Ride Night",
     "start": "2027-04-16T18:30",
@@ -2981,13 +2948,13 @@
     "source_text": ""
   },
   {
-    "uid": "c57f8587e814598ce0150c2f@smsp-calendar.akumarau",
-    "title": "Christian Autosports Club of Australia",
-    "start": "2027-04-17T08:30",
-    "end": "2027-04-17T16:30",
+    "uid": "dc0a7bd60ac764ae9ae0cfd2@smsp-calendar.akumarau",
+    "title": "Driving Solutions - Skid & Slide",
+    "start": "2027-04-16T18:30",
+    "end": "2027-04-16T22:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Circuit",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -3003,6 +2970,17 @@
     "source_text": ""
   },
   {
+    "uid": "c57f8587e814598ce0150c2f@smsp-calendar.akumarau",
+    "title": "Christian Autosports Club of Australia",
+    "start": "2027-04-17T08:30",
+    "end": "2027-04-17T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Circuit",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "c75083f0b057aeca3655d68e@smsp-calendar.akumarau",
     "title": "NSW Road Racing Club",
     "start": "2027-04-17T08:30",
@@ -3010,17 +2988,6 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "0a06526baac5531c3bf65c0c@smsp-calendar.akumarau",
-    "title": "South Circuit SMSP Ride Night",
-    "start": "2027-04-17T18:30",
-    "end": "2027-04-17T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Amaroo (South)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -3036,6 +3003,17 @@
     "source_text": ""
   },
   {
+    "uid": "0a06526baac5531c3bf65c0c@smsp-calendar.akumarau",
+    "title": "South Circuit SMSP Ride Night",
+    "start": "2027-04-17T18:30",
+    "end": "2027-04-17T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Amaroo (South)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "f4999b214e0b2331df023b12@smsp-calendar.akumarau",
     "title": "Waratah Masters Cycling Club",
     "start": "2027-04-18T06:00",
@@ -3047,13 +3025,13 @@
     "source_text": ""
   },
   {
-    "uid": "df06a518354173ca5d8d3b8c@smsp-calendar.akumarau",
-    "title": "NSW Road Racing Club",
+    "uid": "b5357d6294dc91be3c129dd2@smsp-calendar.akumarau",
+    "title": "Driving Solutions - 4WD Driver Training",
     "start": "2027-04-18T08:30",
     "end": "2027-04-18T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
+    "location": "4WD Track",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -3069,13 +3047,13 @@
     "source_text": ""
   },
   {
-    "uid": "b5357d6294dc91be3c129dd2@smsp-calendar.akumarau",
-    "title": "Driving Solutions - 4WD Driver Training",
+    "uid": "df06a518354173ca5d8d3b8c@smsp-calendar.akumarau",
+    "title": "NSW Road Racing Club",
     "start": "2027-04-18T08:30",
     "end": "2027-04-18T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "4WD Track",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -3135,17 +3113,6 @@
     "source_text": ""
   },
   {
-    "uid": "5297bab3984be62103cdf107@smsp-calendar.akumarau",
-    "title": "California Superbike School Australia",
-    "start": "2027-04-23T08:30",
-    "end": "2027-04-23T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "610299706108cacbdc44be18@smsp-calendar.akumarau",
     "title": "Driving Solutions - Advanced Driver Training",
     "start": "2027-04-23T08:30",
@@ -3153,6 +3120,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "5297bab3984be62103cdf107@smsp-calendar.akumarau",
+    "title": "California Superbike School Australia",
+    "start": "2027-04-23T08:30",
+    "end": "2027-04-23T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -3179,17 +3157,6 @@
     "source_text": ""
   },
   {
-    "uid": "a372551e59db662769ff95e2@smsp-calendar.akumarau",
-    "title": "Production Sports - 2027 Race Series",
-    "start": "2027-04-24T18:30",
-    "end": "2027-04-24T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "1791e3780eb7d30499c9b1b9@smsp-calendar.akumarau",
     "title": "Australian Drift Club",
     "start": "2027-04-24T18:30",
@@ -3197,6 +3164,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "a372551e59db662769ff95e2@smsp-calendar.akumarau",
+    "title": "Production Sports - 2027 Race Series",
+    "start": "2027-04-24T18:30",
+    "end": "2027-04-24T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -3278,17 +3256,6 @@
     "source_text": ""
   },
   {
-    "uid": "b566d903d7f04d4d3fbe9d9b@smsp-calendar.akumarau",
-    "title": "Driving Solutions - 4WD Driver Training",
-    "start": "2027-05-02T08:30",
-    "end": "2027-05-02T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "4WD Track",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "127caa8b2496f493268b584d@smsp-calendar.akumarau",
     "title": "Australian Drift Club",
     "start": "2027-05-02T08:30",
@@ -3307,6 +3274,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Amaroo (South)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "b566d903d7f04d4d3fbe9d9b@smsp-calendar.akumarau",
+    "title": "Driving Solutions - 4WD Driver Training",
+    "start": "2027-05-02T08:30",
+    "end": "2027-05-02T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "4WD Track",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -3388,6 +3366,17 @@
     "source_text": ""
   },
   {
+    "uid": "b6d4f4b0ba7daaa6f206e233@smsp-calendar.akumarau",
+    "title": "Drift Sydney",
+    "start": "2027-05-08T08:30",
+    "end": "2027-05-08T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "004027b24c223c763481d77e@smsp-calendar.akumarau",
     "title": "Fastrack Experiences - Exotic Supercars",
     "start": "2027-05-08T08:30",
@@ -3410,17 +3399,6 @@
     "source_text": ""
   },
   {
-    "uid": "b6d4f4b0ba7daaa6f206e233@smsp-calendar.akumarau",
-    "title": "Drift Sydney",
-    "start": "2027-05-08T08:30",
-    "end": "2027-05-08T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "ba0db6311c207814e9be46bc@smsp-calendar.akumarau",
     "title": "Fastrack Experiences - V8 Racecars",
     "start": "2027-05-08T08:30",
@@ -3432,17 +3410,6 @@
     "source_text": ""
   },
   {
-    "uid": "3ae6da9c5d629e57215ebdca@smsp-calendar.akumarau",
-    "title": "Tuned. Car Meet",
-    "start": "2027-05-08T18:30",
-    "end": "2027-05-08T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "9740846b43cce5b59cbe38b7@smsp-calendar.akumarau",
     "title": "Drift Sydney",
     "start": "2027-05-08T18:30",
@@ -3450,6 +3417,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP), Skid Circuit",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "3ae6da9c5d629e57215ebdca@smsp-calendar.akumarau",
+    "title": "Tuned. Car Meet",
+    "start": "2027-05-08T18:30",
+    "end": "2027-05-08T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -3663,6 +3641,17 @@
     "source_text": ""
   },
   {
+    "uid": "bc1b8823dedb129fc867b40e@smsp-calendar.akumarau",
+    "title": "Mazda MX-5 Club of NSW",
+    "start": "2027-05-22T08:30",
+    "end": "2027-05-22T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "9913e5c578164182dbce3297@smsp-calendar.akumarau",
     "title": "Driving Solutions - 4WD Driver Training",
     "start": "2027-05-22T08:30",
@@ -3681,17 +3670,6 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "bc1b8823dedb129fc867b40e@smsp-calendar.akumarau",
-    "title": "Mazda MX-5 Club of NSW",
-    "start": "2027-05-22T08:30",
-    "end": "2027-05-22T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -3718,6 +3696,17 @@
     "source_text": ""
   },
   {
+    "uid": "a1454ccd3d2b6a328afb4944@smsp-calendar.akumarau",
+    "title": "SMSP Ride Days",
+    "start": "2027-05-23T08:30",
+    "end": "2027-05-23T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "918a53dbfad34c3f16288703@smsp-calendar.akumarau",
     "title": "Impreza WRX Club Inc.",
     "start": "2027-05-23T08:30",
@@ -3736,17 +3725,6 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "a1454ccd3d2b6a328afb4944@smsp-calendar.akumarau",
-    "title": "SMSP Ride Days",
-    "start": "2027-05-23T08:30",
-    "end": "2027-05-23T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -3784,17 +3762,6 @@
     "source_text": ""
   },
   {
-    "uid": "47e7963748d1a04fad2418eb@smsp-calendar.akumarau",
-    "title": "SMSP Track Day",
-    "start": "2027-05-26T08:30",
-    "end": "2027-05-26T17:00",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "26c3135457f9f387984982ce@smsp-calendar.akumarau",
     "title": "Driving Solutions - Advanced Driver Training",
     "start": "2027-05-26T08:30",
@@ -3802,6 +3769,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "47e7963748d1a04fad2418eb@smsp-calendar.akumarau",
+    "title": "SMSP Track Day",
+    "start": "2027-05-26T08:30",
+    "end": "2027-05-26T17:00",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -3949,17 +3927,6 @@
     "source_text": ""
   },
   {
-    "uid": "80764c5a68e55bb7960efe00@smsp-calendar.akumarau",
-    "title": "Driving Solutions - 4WD Driver Training",
-    "start": "2027-06-05T08:30",
-    "end": "2027-06-05T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "4WD Track",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "079fc192631c6a7533456b8c@smsp-calendar.akumarau",
     "title": "Australian Drift Club",
     "start": "2027-06-05T08:30",
@@ -3967,6 +3934,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "80764c5a68e55bb7960efe00@smsp-calendar.akumarau",
+    "title": "Driving Solutions - 4WD Driver Training",
+    "start": "2027-06-05T08:30",
+    "end": "2027-06-05T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "4WD Track",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -4345,17 +4323,6 @@
     "source_text": ""
   },
   {
-    "uid": "6ca693c340c506be42d9c4ac@smsp-calendar.akumarau",
-    "title": "Drift School Australia",
-    "start": "2027-07-03T08:30",
-    "end": "2027-07-03T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Circuit, Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "90788642466dd99d9a2ab04b@smsp-calendar.akumarau",
     "title": "SMSP Ride Days",
     "start": "2027-07-03T08:30",
@@ -4363,6 +4330,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "6ca693c340c506be42d9c4ac@smsp-calendar.akumarau",
+    "title": "Drift School Australia",
+    "start": "2027-07-03T08:30",
+    "end": "2027-07-03T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Circuit, Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -4378,17 +4356,6 @@
     "source_text": ""
   },
   {
-    "uid": "e115f16babd0cfdf199e1390@smsp-calendar.akumarau",
-    "title": "Australian Drift Club",
-    "start": "2027-07-03T18:30",
-    "end": "2027-07-03T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Amaroo (South)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "1f01807d06d47a0cc15313ae@smsp-calendar.akumarau",
     "title": "Mazda MX-5 Club of NSW",
     "start": "2027-07-03T18:30",
@@ -4400,13 +4367,24 @@
     "source_text": ""
   },
   {
-    "uid": "50629cf4fce0d7d7b43a1b08@smsp-calendar.akumarau",
-    "title": "Porsche Club NSW",
+    "uid": "e115f16babd0cfdf199e1390@smsp-calendar.akumarau",
+    "title": "Australian Drift Club",
+    "start": "2027-07-03T18:30",
+    "end": "2027-07-03T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Amaroo (South)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "6c8ad03761705c44f982582f@smsp-calendar.akumarau",
+    "title": "MRA - Motor Racing Australia",
     "start": "2027-07-04T08:30",
     "end": "2027-07-04T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -4422,13 +4400,13 @@
     "source_text": ""
   },
   {
-    "uid": "6c8ad03761705c44f982582f@smsp-calendar.akumarau",
-    "title": "MRA - Motor Racing Australia",
+    "uid": "50629cf4fce0d7d7b43a1b08@smsp-calendar.akumarau",
+    "title": "Porsche Club NSW",
     "start": "2027-07-04T08:30",
     "end": "2027-07-04T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -4521,17 +4499,6 @@
     "source_text": ""
   },
   {
-    "uid": "543c401277aa714fb2c50ac0@smsp-calendar.akumarau",
-    "title": "BMW Drivers' Club NSW",
-    "start": "2027-07-11T08:30",
-    "end": "2027-07-11T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "365da231c4b08c48beb294e7@smsp-calendar.akumarau",
     "title": "2027 NSW Supersprints Round 4",
     "start": "2027-07-11T08:30",
@@ -4539,6 +4506,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "543c401277aa714fb2c50ac0@smsp-calendar.akumarau",
+    "title": "BMW Drivers' Club NSW",
+    "start": "2027-07-11T08:30",
+    "end": "2027-07-11T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -4587,13 +4565,13 @@
     "source_text": ""
   },
   {
-    "uid": "9fb2a33539b07f2304eab892@smsp-calendar.akumarau",
-    "title": "SMSP Ride Days",
+    "uid": "05969413b450dfe1f8d865c8@smsp-calendar.akumarau",
+    "title": "Driving Solutions - Trailer Towing Course",
     "start": "2027-07-17T08:30",
     "end": "2027-07-17T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
+    "location": "Skid Circuit",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -4609,13 +4587,13 @@
     "source_text": ""
   },
   {
-    "uid": "05969413b450dfe1f8d865c8@smsp-calendar.akumarau",
-    "title": "Driving Solutions - Trailer Towing Course",
+    "uid": "9fb2a33539b07f2304eab892@smsp-calendar.akumarau",
+    "title": "SMSP Ride Days",
     "start": "2027-07-17T08:30",
     "end": "2027-07-17T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Circuit",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -4627,17 +4605,6 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Druitt (North), Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "333a8e60af573ca355d1e252@smsp-calendar.akumarau",
-    "title": "Driving Solutions - 4WD Driver Training",
-    "start": "2027-07-18T08:30",
-    "end": "2027-07-18T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "4WD Track",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -4660,6 +4627,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Druitt (North)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "333a8e60af573ca355d1e252@smsp-calendar.akumarau",
+    "title": "Driving Solutions - 4WD Driver Training",
+    "start": "2027-07-18T08:30",
+    "end": "2027-07-18T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "4WD Track",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -4763,17 +4741,6 @@
     "source_text": ""
   },
   {
-    "uid": "54b6c3d7b4c07aceabd280c0@smsp-calendar.akumarau",
-    "title": "Porsche Sydney South",
-    "start": "2027-07-29T08:30",
-    "end": "2027-07-29T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "a911229375a74961293bdd6a@smsp-calendar.akumarau",
     "title": "Driving Solutions - NSW Fire",
     "start": "2027-07-29T08:30",
@@ -4785,21 +4752,21 @@
     "source_text": ""
   },
   {
-    "uid": "45850fa5ddb0edda1bee9548@smsp-calendar.akumarau",
-    "title": "Driving Solutions - Advanced Driver Training",
-    "start": "2027-07-30T08:30",
-    "end": "2027-07-30T16:30",
+    "uid": "54b6c3d7b4c07aceabd280c0@smsp-calendar.akumarau",
+    "title": "Porsche Sydney South",
+    "start": "2027-07-29T08:30",
+    "end": "2027-07-29T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
   {
-    "uid": "867becf98bf1abbc4f1dfe9d@smsp-calendar.akumarau",
-    "title": "Driving Solutions - Skid & Slide",
-    "start": "2027-07-30T18:30",
-    "end": "2027-07-30T22:30",
+    "uid": "45850fa5ddb0edda1bee9548@smsp-calendar.akumarau",
+    "title": "Driving Solutions - Advanced Driver Training",
+    "start": "2027-07-30T08:30",
+    "end": "2027-07-30T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
@@ -4818,6 +4785,17 @@
     "source_text": ""
   },
   {
+    "uid": "867becf98bf1abbc4f1dfe9d@smsp-calendar.akumarau",
+    "title": "Driving Solutions - Skid & Slide",
+    "start": "2027-07-30T18:30",
+    "end": "2027-07-30T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "ee40cd425d75b3b165e5bbc9@smsp-calendar.akumarau",
     "title": "Drift Sydney",
     "start": "2027-07-31T08:30",
@@ -4829,17 +4807,6 @@
     "source_text": ""
   },
   {
-    "uid": "3b1fb51fff088d9bd8814b6f@smsp-calendar.akumarau",
-    "title": "Motor Events Racing",
-    "start": "2027-07-31T08:30",
-    "end": "2027-07-31T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "0f453f22d10ee587ddd542e6@smsp-calendar.akumarau",
     "title": "Driving Solutions - 4WD Driver Training",
     "start": "2027-07-31T08:30",
@@ -4847,6 +4814,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "4WD Track",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "3b1fb51fff088d9bd8814b6f@smsp-calendar.akumarau",
+    "title": "Motor Events Racing",
+    "start": "2027-07-31T08:30",
+    "end": "2027-07-31T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -4928,17 +4906,6 @@
     "source_text": ""
   },
   {
-    "uid": "81a5ddf25f76c8d20ae40698@smsp-calendar.akumarau",
-    "title": "Fastrack Experiences - V8 Racecars",
-    "start": "2027-08-06T08:30",
-    "end": "2027-08-06T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Druitt (North)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "fe07755dce3c1c9a6253ef5c@smsp-calendar.akumarau",
     "title": "Driving Solutions - NSW Fire",
     "start": "2027-08-06T08:30",
@@ -4961,13 +4928,13 @@
     "source_text": ""
   },
   {
-    "uid": "ab5c2a6c68fbe1936a749071@smsp-calendar.akumarau",
-    "title": "Driving Solutions - Skid & Slide",
-    "start": "2027-08-06T18:30",
-    "end": "2027-08-06T22:30",
+    "uid": "81a5ddf25f76c8d20ae40698@smsp-calendar.akumarau",
+    "title": "Fastrack Experiences - V8 Racecars",
+    "start": "2027-08-06T08:30",
+    "end": "2027-08-06T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
+    "location": "Druitt (North)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -4983,10 +4950,10 @@
     "source_text": ""
   },
   {
-    "uid": "50c43969d2685a2cb34be333@smsp-calendar.akumarau",
-    "title": "Impreza WRX Club Inc.",
-    "start": "2027-08-07T08:30",
-    "end": "2027-08-07T16:30",
+    "uid": "ab5c2a6c68fbe1936a749071@smsp-calendar.akumarau",
+    "title": "Driving Solutions - Skid & Slide",
+    "start": "2027-08-06T18:30",
+    "end": "2027-08-06T22:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
@@ -4994,13 +4961,13 @@
     "source_text": ""
   },
   {
-    "uid": "d07a496bc9a08dd200dd2654@smsp-calendar.akumarau",
-    "title": "Fastrack Experiences - Exotic Supercars",
+    "uid": "50c43969d2685a2cb34be333@smsp-calendar.akumarau",
+    "title": "Impreza WRX Club Inc.",
     "start": "2027-08-07T08:30",
     "end": "2027-08-07T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Amaroo (South)",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -5027,6 +4994,17 @@
     "source_text": ""
   },
   {
+    "uid": "d07a496bc9a08dd200dd2654@smsp-calendar.akumarau",
+    "title": "Fastrack Experiences - Exotic Supercars",
+    "start": "2027-08-07T08:30",
+    "end": "2027-08-07T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Amaroo (South)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "b7cac4c1bd2c8289b69c2dd9@smsp-calendar.akumarau",
     "title": "Drift Sydney",
     "start": "2027-08-07T18:30",
@@ -5038,17 +5016,6 @@
     "source_text": ""
   },
   {
-    "uid": "3deeed0df67a4ab6a282f099@smsp-calendar.akumarau",
-    "title": "Fastrack Experiences - Exotic Supercars",
-    "start": "2027-08-08T08:30",
-    "end": "2027-08-08T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Amaroo (South)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "b9689b8f7a354851e4c723eb@smsp-calendar.akumarau",
     "title": "Drift School Australia",
     "start": "2027-08-08T08:30",
@@ -5056,6 +5023,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Circuit, Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "3deeed0df67a4ab6a282f099@smsp-calendar.akumarau",
+    "title": "Fastrack Experiences - Exotic Supercars",
+    "start": "2027-08-08T08:30",
+    "end": "2027-08-08T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Amaroo (South)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -5126,13 +5104,13 @@
     "source_text": ""
   },
   {
-    "uid": "4f8e54a80cea56a01ac4b43c@smsp-calendar.akumarau",
-    "title": "Driving Solutions - 4WD Driver Training",
+    "uid": "2550f9b91a00d5129ee81ae8@smsp-calendar.akumarau",
+    "title": "St. George Motorcycle Club",
     "start": "2027-08-14T08:30",
     "end": "2027-08-14T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "4WD Track",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -5148,13 +5126,13 @@
     "source_text": ""
   },
   {
-    "uid": "2550f9b91a00d5129ee81ae8@smsp-calendar.akumarau",
-    "title": "St. George Motorcycle Club",
+    "uid": "4f8e54a80cea56a01ac4b43c@smsp-calendar.akumarau",
+    "title": "Driving Solutions - 4WD Driver Training",
     "start": "2027-08-14T08:30",
     "end": "2027-08-14T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
+    "location": "4WD Track",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -5170,17 +5148,6 @@
     "source_text": ""
   },
   {
-    "uid": "6bad123c05e41f6611437eb9@smsp-calendar.akumarau",
-    "title": "Porsche Club NSW",
-    "start": "2027-08-15T08:30",
-    "end": "2027-08-15T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "290253929ab8785d13797f14@smsp-calendar.akumarau",
     "title": "St. George Motorcycle Club",
     "start": "2027-08-15T08:30",
@@ -5188,6 +5155,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "6bad123c05e41f6611437eb9@smsp-calendar.akumarau",
+    "title": "Porsche Club NSW",
+    "start": "2027-08-15T08:30",
+    "end": "2027-08-15T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -5456,6 +5434,17 @@
     "source_text": ""
   },
   {
+    "uid": "0124fbc7dd73b6feb0a0fb07@smsp-calendar.akumarau",
+    "title": "2027 Ferrari Challenge Trofeo Pirelli Australasia - Round 5",
+    "start": "2027-09-11T08:30",
+    "end": "2027-09-11T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP), Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "2b454f799f32a3b27eaa6587@smsp-calendar.akumarau",
     "title": "Driving Solutions - 4WD Driver Training",
     "start": "2027-09-11T08:30",
@@ -5467,13 +5456,13 @@
     "source_text": ""
   },
   {
-    "uid": "0124fbc7dd73b6feb0a0fb07@smsp-calendar.akumarau",
-    "title": "2027 Ferrari Challenge Trofeo Pirelli Australasia - Round 5",
-    "start": "2027-09-11T08:30",
-    "end": "2027-09-11T16:30",
+    "uid": "ee31310dada6001c0fd8b8fd@smsp-calendar.akumarau",
+    "title": "Road and Track Drivers Club - RTDC",
+    "start": "2027-09-11T18:30",
+    "end": "2027-09-11T22:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP), Skid Pan",
+    "location": "Skid Circuit",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -5496,17 +5485,6 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "ee31310dada6001c0fd8b8fd@smsp-calendar.akumarau",
-    "title": "Road and Track Drivers Club - RTDC",
-    "start": "2027-09-11T18:30",
-    "end": "2027-09-11T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Circuit",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -5566,17 +5544,6 @@
     "source_text": ""
   },
   {
-    "uid": "625fb9de793b3463aa2388e9@smsp-calendar.akumarau",
-    "title": "Anglo Racing Academy - Formula Ford Experience",
-    "start": "2027-09-17T08:30",
-    "end": "2027-09-17T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Amaroo (South)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "af92de8bc142bcadd7ea3abb@smsp-calendar.akumarau",
     "title": "Driving Solutions - Defensive Driver Training",
     "start": "2027-09-17T08:30",
@@ -5584,6 +5551,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Circuit, Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "625fb9de793b3463aa2388e9@smsp-calendar.akumarau",
+    "title": "Anglo Racing Academy - Formula Ford Experience",
+    "start": "2027-09-17T08:30",
+    "end": "2027-09-17T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Amaroo (South)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -5610,6 +5588,17 @@
     "source_text": ""
   },
   {
+    "uid": "fcef388e05817980d622f1c2@smsp-calendar.akumarau",
+    "title": "Drift School Australia",
+    "start": "2027-09-18T08:30",
+    "end": "2027-09-18T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Circuit, Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "d4a9e8dcffb3ddd84a74ef8d@smsp-calendar.akumarau",
     "title": "Fastrack Experiences - Exotic Supercars",
     "start": "2027-09-18T08:30",
@@ -5632,13 +5621,13 @@
     "source_text": ""
   },
   {
-    "uid": "fcef388e05817980d622f1c2@smsp-calendar.akumarau",
-    "title": "Drift School Australia",
-    "start": "2027-09-18T08:30",
-    "end": "2027-09-18T16:30",
+    "uid": "e09f71b613f4e9b18b1c2f96@smsp-calendar.akumarau",
+    "title": "Tuned. Car Meet",
+    "start": "2027-09-18T18:30",
+    "end": "2027-09-18T22:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Circuit, Skid Pan",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -5654,17 +5643,6 @@
     "source_text": ""
   },
   {
-    "uid": "e09f71b613f4e9b18b1c2f96@smsp-calendar.akumarau",
-    "title": "Tuned. Car Meet",
-    "start": "2027-09-18T18:30",
-    "end": "2027-09-18T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "8918edf7cf79f99237ccfd46@smsp-calendar.akumarau",
     "title": "Waratah Masters Cycling Club",
     "start": "2027-09-19T06:00",
@@ -5672,6 +5650,28 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Druitt (North)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "fa8b1632bc2c462d723d7932@smsp-calendar.akumarau",
+    "title": "Fastrack Experiences - V8 Racecars",
+    "start": "2027-09-19T08:30",
+    "end": "2027-09-19T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Druitt (North)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "73d5a965b1414401fbb10159@smsp-calendar.akumarau",
+    "title": "BMW Drivers' Club NSW",
+    "start": "2027-09-19T08:30",
+    "end": "2027-09-19T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -5694,28 +5694,6 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "4WD Track",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "73d5a965b1414401fbb10159@smsp-calendar.akumarau",
-    "title": "BMW Drivers' Club NSW",
-    "start": "2027-09-19T08:30",
-    "end": "2027-09-19T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "fa8b1632bc2c462d723d7932@smsp-calendar.akumarau",
-    "title": "Fastrack Experiences - V8 Racecars",
-    "start": "2027-09-19T08:30",
-    "end": "2027-09-19T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Druitt (North)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -5819,17 +5797,6 @@
     "source_text": ""
   },
   {
-    "uid": "481c22128c62b193fa56e98a@smsp-calendar.akumarau",
-    "title": "Driving Solutions - Defensive Driver Training",
-    "start": "2027-09-29T08:30",
-    "end": "2027-09-29T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Circuit, Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "06ac6f94fdb29a8c0f530084@smsp-calendar.akumarau",
     "title": "SMSP Open Pit Lane",
     "start": "2027-09-29T08:30",
@@ -5837,6 +5804,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "481c22128c62b193fa56e98a@smsp-calendar.akumarau",
+    "title": "Driving Solutions - Defensive Driver Training",
+    "start": "2027-09-29T08:30",
+    "end": "2027-09-29T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Circuit, Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -5874,17 +5852,6 @@
     "source_text": ""
   },
   {
-    "uid": "d9d44022d20c5762867884c1@smsp-calendar.akumarau",
-    "title": "Driving Solutions - Skid & Slide",
-    "start": "2027-10-01T18:30",
-    "end": "2027-10-01T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "577366970cc75952377654ae@smsp-calendar.akumarau",
     "title": "SMSP Ride Night",
     "start": "2027-10-01T18:30",
@@ -5892,6 +5859,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "d9d44022d20c5762867884c1@smsp-calendar.akumarau",
+    "title": "Driving Solutions - Skid & Slide",
+    "start": "2027-10-01T18:30",
+    "end": "2027-10-01T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -5929,17 +5907,6 @@
     "source_text": ""
   },
   {
-    "uid": "b34e4dd3da974e9315ac50e0@smsp-calendar.akumarau",
-    "title": "Drift School Australia",
-    "start": "2027-10-02T18:30",
-    "end": "2027-10-02T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Circuit, Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "83b839c85ae1c14f5a905783@smsp-calendar.akumarau",
     "title": "Australian Drift Club",
     "start": "2027-10-02T18:30",
@@ -5947,6 +5914,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Amaroo (South)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "b34e4dd3da974e9315ac50e0@smsp-calendar.akumarau",
+    "title": "Drift School Australia",
+    "start": "2027-10-02T18:30",
+    "end": "2027-10-02T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Circuit, Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -6039,17 +6017,6 @@
     "source_text": ""
   },
   {
-    "uid": "48a3f8ac01086d21039e91ed@smsp-calendar.akumarau",
-    "title": "Drift Sydney",
-    "start": "2027-10-09T18:30",
-    "end": "2027-10-09T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP), Skid Circuit",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "3c4f07aa5a8d55389bf7032b@smsp-calendar.akumarau",
     "title": "Tuned. Car Meet",
     "start": "2027-10-09T18:30",
@@ -6057,6 +6024,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "48a3f8ac01086d21039e91ed@smsp-calendar.akumarau",
+    "title": "Drift Sydney",
+    "start": "2027-10-09T18:30",
+    "end": "2027-10-09T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP), Skid Circuit",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -6116,17 +6094,6 @@
     "source_text": ""
   },
   {
-    "uid": "55e7c2427e466ba0d2112cb8@smsp-calendar.akumarau",
-    "title": "Driving Solutions - Trailer Towing Course",
-    "start": "2027-10-13T08:30",
-    "end": "2027-10-13T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Circuit",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "2b886b2c2bfc0dca1a032658@smsp-calendar.akumarau",
     "title": "SMSP Track Day",
     "start": "2027-10-13T08:30",
@@ -6134,6 +6101,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Gardner (GP)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "55e7c2427e466ba0d2112cb8@smsp-calendar.akumarau",
+    "title": "Driving Solutions - Trailer Towing Course",
+    "start": "2027-10-13T08:30",
+    "end": "2027-10-13T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Circuit",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -6149,17 +6127,6 @@
     "source_text": ""
   },
   {
-    "uid": "bd6d0e902f4411268ffc5e1e@smsp-calendar.akumarau",
-    "title": "Driving Solutions - Skid & Slide",
-    "start": "2027-10-15T18:30",
-    "end": "2027-10-15T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "563c5166ad684dc183da15d6@smsp-calendar.akumarau",
     "title": "NSW Road Racing Club",
     "start": "2027-10-15T18:30",
@@ -6171,13 +6138,13 @@
     "source_text": ""
   },
   {
-    "uid": "6af7f3e4f3bd2c805c26acd6@smsp-calendar.akumarau",
-    "title": "NSW Road Racing Club",
-    "start": "2027-10-16T08:30",
-    "end": "2027-10-16T16:30",
+    "uid": "bd6d0e902f4411268ffc5e1e@smsp-calendar.akumarau",
+    "title": "Driving Solutions - Skid & Slide",
+    "start": "2027-10-15T18:30",
+    "end": "2027-10-15T22:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -6189,6 +6156,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "6af7f3e4f3bd2c805c26acd6@smsp-calendar.akumarau",
+    "title": "NSW Road Racing Club",
+    "start": "2027-10-16T08:30",
+    "end": "2027-10-16T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -6259,17 +6237,6 @@
     "source_text": ""
   },
   {
-    "uid": "d64d5c10d5f415f50a702886@smsp-calendar.akumarau",
-    "title": "South Circuit SMSP Ride Night",
-    "start": "2027-10-22T18:30",
-    "end": "2027-10-22T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Amaroo (South)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "37ba5651caf83fc2eb61bb9a@smsp-calendar.akumarau",
     "title": "Drift School Australia",
     "start": "2027-10-22T18:30",
@@ -6277,6 +6244,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Circuit, Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "d64d5c10d5f415f50a702886@smsp-calendar.akumarau",
+    "title": "South Circuit SMSP Ride Night",
+    "start": "2027-10-22T18:30",
+    "end": "2027-10-22T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Amaroo (South)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -6380,17 +6358,6 @@
     "source_text": ""
   },
   {
-    "uid": "f968d3be10bcf54818221843@smsp-calendar.akumarau",
-    "title": "Production Sports - 2027 Race Series",
-    "start": "2027-10-30T18:30",
-    "end": "2027-10-30T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "f9a4fb1ae1bbb6a377fdbc35@smsp-calendar.akumarau",
     "title": "Australian Drift Club",
     "start": "2027-10-30T18:30",
@@ -6409,6 +6376,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Circuit",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "f968d3be10bcf54818221843@smsp-calendar.akumarau",
+    "title": "Production Sports - 2027 Race Series",
+    "start": "2027-10-30T18:30",
+    "end": "2027-10-30T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -6589,6 +6567,17 @@
     "source_text": ""
   },
   {
+    "uid": "515780e2652f32b09959c15c@smsp-calendar.akumarau",
+    "title": "Porsche Club NSW",
+    "start": "2027-11-07T08:30",
+    "end": "2027-11-07T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "1317655fb71ae3e7793aeacf@smsp-calendar.akumarau",
     "title": "Fastrack Experiences - V8 Racecars",
     "start": "2027-11-07T08:30",
@@ -6607,17 +6596,6 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Circuit",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "515780e2652f32b09959c15c@smsp-calendar.akumarau",
-    "title": "Porsche Club NSW",
-    "start": "2027-11-07T08:30",
-    "end": "2027-11-07T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -6721,17 +6699,6 @@
     "source_text": ""
   },
   {
-    "uid": "13ab9726953317094ecf02c7@smsp-calendar.akumarau",
-    "title": "HSRCA Summer Festival",
-    "start": "2027-11-19T08:30",
-    "end": "2027-11-19T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP), Skid Circuit, Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "c0d40a7fdc924665ddb72d06@smsp-calendar.akumarau",
     "title": "Driving Solutions - 4WD Driver Training",
     "start": "2027-11-19T08:30",
@@ -6739,6 +6706,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "4WD Track",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "13ab9726953317094ecf02c7@smsp-calendar.akumarau",
+    "title": "HSRCA Summer Festival",
+    "start": "2027-11-19T08:30",
+    "end": "2027-11-19T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP), Skid Circuit, Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -6831,17 +6809,6 @@
     "source_text": ""
   },
   {
-    "uid": "018e2d45cb258f24a5239f6f@smsp-calendar.akumarau",
-    "title": "SMSP Track Night",
-    "start": "2027-11-26T18:30",
-    "end": "2027-11-26T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "defb189e95aa7cf3404f53f5@smsp-calendar.akumarau",
     "title": "Driving Solutions - Skid & Slide",
     "start": "2027-11-26T18:30",
@@ -6853,13 +6820,13 @@
     "source_text": ""
   },
   {
-    "uid": "c27c2ba359b4c2e371c82cb5@smsp-calendar.akumarau",
-    "title": "Impreza WRX Club Inc.",
-    "start": "2027-11-27T08:30",
-    "end": "2027-11-27T16:30",
+    "uid": "018e2d45cb258f24a5239f6f@smsp-calendar.akumarau",
+    "title": "SMSP Track Night",
+    "start": "2027-11-26T18:30",
+    "end": "2027-11-26T22:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -6875,13 +6842,13 @@
     "source_text": ""
   },
   {
-    "uid": "73250c89ddba7ec09e879080@smsp-calendar.akumarau",
-    "title": "Tuned. Car Meet (South Amaroo Paddock)",
-    "start": "2027-11-27T18:30",
-    "end": "2027-11-27T22:30",
+    "uid": "c27c2ba359b4c2e371c82cb5@smsp-calendar.akumarau",
+    "title": "Impreza WRX Club Inc.",
+    "start": "2027-11-27T08:30",
+    "end": "2027-11-27T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Amaroo (South)",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -6908,6 +6875,17 @@
     "source_text": ""
   },
   {
+    "uid": "73250c89ddba7ec09e879080@smsp-calendar.akumarau",
+    "title": "Tuned. Car Meet (South Amaroo Paddock)",
+    "start": "2027-11-27T18:30",
+    "end": "2027-11-27T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Amaroo (South)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "7f96d1fa3ff8927b07657765@smsp-calendar.akumarau",
     "title": "Waratah Masters Cycling Club",
     "start": "2027-11-28T06:00",
@@ -6919,13 +6897,13 @@
     "source_text": ""
   },
   {
-    "uid": "5af873f1f359ba0f8cd6fc55@smsp-calendar.akumarau",
-    "title": "BMW Drivers' Club NSW",
+    "uid": "965574d31543ca2cdb8ec21b@smsp-calendar.akumarau",
+    "title": "SMSP Ride Days",
     "start": "2027-11-28T08:30",
     "end": "2027-11-28T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -6941,13 +6919,13 @@
     "source_text": ""
   },
   {
-    "uid": "965574d31543ca2cdb8ec21b@smsp-calendar.akumarau",
-    "title": "SMSP Ride Days",
+    "uid": "5af873f1f359ba0f8cd6fc55@smsp-calendar.akumarau",
+    "title": "BMW Drivers' Club NSW",
     "start": "2027-11-28T08:30",
     "end": "2027-11-28T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
+    "location": "Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -7029,17 +7007,6 @@
     "source_text": ""
   },
   {
-    "uid": "b402eb7446c63c95ff2bd8ba@smsp-calendar.akumarau",
-    "title": "Driving Solutions - Advanced Driver Training",
-    "start": "2027-12-03T08:30",
-    "end": "2027-12-03T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "09674be7da75430df74a7146@smsp-calendar.akumarau",
     "title": "Fastrack Experiences - V8 Racecars",
     "start": "2027-12-03T08:30",
@@ -7051,10 +7018,10 @@
     "source_text": ""
   },
   {
-    "uid": "3962b2d1c3a8efffd07b7497@smsp-calendar.akumarau",
-    "title": "Driving Solutions - Skid & Slide",
-    "start": "2027-12-03T18:30",
-    "end": "2027-12-03T22:30",
+    "uid": "b402eb7446c63c95ff2bd8ba@smsp-calendar.akumarau",
+    "title": "Driving Solutions - Advanced Driver Training",
+    "start": "2027-12-03T08:30",
+    "end": "2027-12-03T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
@@ -7073,35 +7040,13 @@
     "source_text": ""
   },
   {
-    "uid": "25c428bc8eed62e5536830f1@smsp-calendar.akumarau",
-    "title": "Christian Autosports Club of Australia",
-    "start": "2027-12-04T08:30",
-    "end": "2027-12-04T16:30",
+    "uid": "3962b2d1c3a8efffd07b7497@smsp-calendar.akumarau",
+    "title": "Driving Solutions - Skid & Slide",
+    "start": "2027-12-03T18:30",
+    "end": "2027-12-03T22:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "9caa782c06ec8223c89947f3@smsp-calendar.akumarau",
-    "title": "Driving Solutions - 4WD Driver Training",
-    "start": "2027-12-04T08:30",
-    "end": "2027-12-04T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "4WD Track",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "e1ec2dae9fd74baef8c67f88@smsp-calendar.akumarau",
-    "title": "Fastrack Experiences - Exotic Supercars",
-    "start": "2027-12-04T08:30",
-    "end": "2027-12-04T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Amaroo (South)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -7117,13 +7062,35 @@
     "source_text": ""
   },
   {
-    "uid": "b2aaa8f77975e09a8844ecbc@smsp-calendar.akumarau",
-    "title": "Tuned. Car Meet",
-    "start": "2027-12-04T18:30",
-    "end": "2027-12-04T22:30",
+    "uid": "25c428bc8eed62e5536830f1@smsp-calendar.akumarau",
+    "title": "Christian Autosports Club of Australia",
+    "start": "2027-12-04T08:30",
+    "end": "2027-12-04T16:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "e1ec2dae9fd74baef8c67f88@smsp-calendar.akumarau",
+    "title": "Fastrack Experiences - Exotic Supercars",
+    "start": "2027-12-04T08:30",
+    "end": "2027-12-04T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Amaroo (South)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "9caa782c06ec8223c89947f3@smsp-calendar.akumarau",
+    "title": "Driving Solutions - 4WD Driver Training",
+    "start": "2027-12-04T08:30",
+    "end": "2027-12-04T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "4WD Track",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -7139,6 +7106,17 @@
     "source_text": ""
   },
   {
+    "uid": "b2aaa8f77975e09a8844ecbc@smsp-calendar.akumarau",
+    "title": "Tuned. Car Meet",
+    "start": "2027-12-04T18:30",
+    "end": "2027-12-04T22:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "4d1a87444497b5bb4a32cd02@smsp-calendar.akumarau",
     "title": "Waratah Masters Cycling Club",
     "start": "2027-12-05T06:00",
@@ -7146,6 +7124,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Druitt (North)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "09dc4aa6eb210dfd2345f6b3@smsp-calendar.akumarau",
+    "title": "Drift School Australia",
+    "start": "2027-12-05T08:30",
+    "end": "2027-12-05T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Skid Circuit, Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -7168,17 +7157,6 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Druitt (North)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "09dc4aa6eb210dfd2345f6b3@smsp-calendar.akumarau",
-    "title": "Drift School Australia",
-    "start": "2027-12-05T08:30",
-    "end": "2027-12-05T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Skid Circuit, Skid Pan",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -7260,6 +7238,17 @@
     "source_text": ""
   },
   {
+    "uid": "b77f26d54ee645a69208578e@smsp-calendar.akumarau",
+    "title": "Anglo Racing Academy - Formula Ford Experience",
+    "start": "2027-12-11T08:30",
+    "end": "2027-12-11T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Amaroo (South)",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
     "uid": "afed0eed354dddb6bfcdde6d@smsp-calendar.akumarau",
     "title": "Australian Drift Club",
     "start": "2027-12-11T08:30",
@@ -7282,10 +7271,10 @@
     "source_text": ""
   },
   {
-    "uid": "b77f26d54ee645a69208578e@smsp-calendar.akumarau",
-    "title": "Anglo Racing Academy - Formula Ford Experience",
-    "start": "2027-12-11T08:30",
-    "end": "2027-12-11T16:30",
+    "uid": "b2317fefd8f3f8c7d89c34af@smsp-calendar.akumarau",
+    "title": "South Circuit SMSP Ride Night",
+    "start": "2027-12-11T18:30",
+    "end": "2027-12-11T22:30",
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Amaroo (South)",
@@ -7300,17 +7289,6 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Druitt (North), Skid Pan",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
-    "uid": "b2317fefd8f3f8c7d89c34af@smsp-calendar.akumarau",
-    "title": "South Circuit SMSP Ride Night",
-    "start": "2027-12-11T18:30",
-    "end": "2027-12-11T22:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Amaroo (South)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   },
@@ -7447,17 +7425,6 @@
     "source_text": ""
   },
   {
-    "uid": "a62400319d19bf31accba2d0@smsp-calendar.akumarau",
-    "title": "SMSP Ride Days",
-    "start": "2027-12-19T08:30",
-    "end": "2027-12-19T16:30",
-    "all_day": false,
-    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
-    "location": "Gardner (GP)",
-    "description": "Source: Sydney Motorsport Park public event calendar",
-    "source_text": ""
-  },
-  {
     "uid": "dfca002f1daf699ebbae0a6b@smsp-calendar.akumarau",
     "title": "Drift School Australia",
     "start": "2027-12-19T08:30",
@@ -7465,6 +7432,17 @@
     "all_day": false,
     "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
     "location": "Skid Circuit, Skid Pan",
+    "description": "Source: Sydney Motorsport Park public event calendar",
+    "source_text": ""
+  },
+  {
+    "uid": "a62400319d19bf31accba2d0@smsp-calendar.akumarau",
+    "title": "SMSP Ride Days",
+    "start": "2027-12-19T08:30",
+    "end": "2027-12-19T16:30",
+    "all_day": false,
+    "url": "https://events.sydneymotorsportpark.com.au/eventcalendar/s/",
+    "location": "Gardner (GP)",
     "description": "Source: Sydney Motorsport Park public event calendar",
     "source_text": ""
   }
