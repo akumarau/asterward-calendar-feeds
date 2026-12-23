@@ -88,12 +88,12 @@ def write_calendar(filename, prodid, calname, events):
                   f"SUMMARY:{esc(ev['summary'])}", f"LOCATION:{esc(ev['location'])}",
                   f"GEO:{ev['geo'][0]:.5f};{ev['geo'][1]:.5f}", f"URL:{ev['url']}",
                   f"DESCRIPTION:{esc(ev['description'])}", f"CATEGORIES:{ev['category']}",
-                  "TRANSP:TRANSPARENT", "X-MICROSOFT-CDO-BUSYSTATUS:FREE",
-                  "BEGIN:VALARM", "ACTION:DISPLAY", "TRIGGER:-P2D",
-                  f"DESCRIPTION:{esc('Check cloud and weather: ' + ev['summary'])}", "END:VALARM",
-                  "BEGIN:VALARM", "ACTION:DISPLAY", "TRIGGER:-PT3H",
-                  f"DESCRIPTION:{esc('Leave soon: ' + ev['summary'])}", "END:VALARM"]
-        for trigger, text in ev.get("alarms", []):
+                  "TRANSP:TRANSPARENT", "X-MICROSOFT-CDO-BUSYSTATUS:FREE"]
+        # Standard alarms, unless the event brings its own full set (own_alarms).
+        alarms = [] if ev.get("own_alarms") else [
+            ("-P2D", "Check cloud and weather: " + ev["summary"]),
+            ("-PT3H", "Leave soon: " + ev["summary"])]
+        for trigger, text in alarms + ev.get("alarms", []):
             lines += ["BEGIN:VALARM", "ACTION:DISPLAY", f"TRIGGER:{trigger}",
                       f"DESCRIPTION:{esc(text)}", "END:VALARM"]
         lines.append("END:VEVENT")

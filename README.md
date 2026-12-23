@@ -80,10 +80,11 @@ Weekend nights nearest each new moon, plus booked astro sessions. June and early
 
 ### Full Moon 2027
 
-For each full moon, the evening where moonrise lands closest to sunset. The generator then solves the exact camera pin where the rising moon sits on the landmark. June is skipped for travel.
+Starts with the 24 December 2026 supermoon. For each full moon, the evening where moonrise lands closest to sunset. The generator then solves the exact camera pin where the rising moon sits on the landmark. June is skipped for travel.
 
 | Evening | Landmark | Camera spot | Alignment |
 |---|---|---|---|
+| Thu 24 Dec 2026 | Sydney Harbour Bridge (Christmas Eve supermoon) | Pirrama Park, Pyrmont | 21:02 |
 | Fri 22 Jan | Sydney Harbour Bridge (supermoon, self guided) | Barangaroo Reserve | 20:44 |
 | Sun 21 Feb | Nobbys Lighthouse | Stockton foreshore | 19:52 |
 | Mon 22 Mar | Barrenjoey Lighthouse | West Head Lookout | 18:46 |

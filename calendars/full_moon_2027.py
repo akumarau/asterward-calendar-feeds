@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build docs/full-moon-2027.ics: long lens full moon alignments near Sydney, 2027.
+"""Build docs/full-moon-2027.ics: long lens full moon alignments near Sydney, Dec 2026 and 2027.
 
 Run: python calendars/full_moon_2027.py   (needs: pip install -r calendars/requirements-astro.txt)
 
@@ -15,7 +15,8 @@ from astro_ics import fov_deg, gmaps, tpe, write_calendar
 import astro_tides as TD
 
 HOME = (-33.8366, 151.2190)  # Neutral Bay, for straight line distance only
-FULL_MOONS = [dt.astimezone(A.SYD) for dt, n in A.moon_phases(2027) if n == "Full Moon"]
+FULL_MOONS = [dt.astimezone(A.SYD) for y in (2026, 2027)
+              for dt, n in A.moon_phases(y) if n == "Full Moon"]
 
 # Landmark: pin, top height above sea level (m, approx), base height (m), target wording.
 LANDMARKS = {
@@ -53,11 +54,44 @@ VIEWPOINTS = {
         place="Orient Point foreshore, Orient Point NSW 2540"),
     "Kiama Surf Beach": dict(pin=(-34.67634, 150.85456), elev=4,
         place="Kiama Surf Beach, Manning Street, Kiama NSW 2533"),
+    "Pirrama Park": dict(pin=(-33.86321, 151.19275), elev=2,
+        place="Pirrama Park, Pirrama Road, Pyrmont NSW 2009"),
     "Barangaroo Reserve": dict(pin=(-33.85775, 151.20010), elev=2,
         place="Wulugul Walk, Barangaroo Reserve, Barangaroo NSW 2000"),
 }
 
 PLAN = [
+    dict(evening=date(2026, 12, 24), vp="Pirrama Park", lm="Sydney Harbour Bridge",
+         title="Christmas Eve supermoon through the arch", day_note="(Christmas Eve)",
+         supermoon="Supermoon: about 356,700 km centre to centre, the closest full moon since January 2018.",
+         what="The biggest full moon of 2026 rising just left of the south pylons, climbing through the steelwork "
+              "of the Harbour Bridge and reaching the top of the arch in deep blue twilight, seen across the water "
+              "from Pyrmont.",
+         notes=["GO OR NO GO: check the cloud at 17:30. Go only if more than 75% of the sky is clear, with a clear "
+                "strip low in the east north east.",
+                "Parking: street bays on Pirrama Road, about 55 m from the pin along a paved promenade. Parts of the "
+                "street are 2P ticket, so read the sign. Fallback: Jones Bay Wharf car park, 17 to 23 Pirrama Road.",
+                "SHOT 1, 20:47 to 20:58: the moon low and orange, sitting on the deck and then inside the arch steelwork. "
+                "Use 400 mm. This is the frame to prioritise.",
+                "SHOT 2, 21:02: the moon on the crown of the arch. Use 400 mm.",
+                "SHOT 3, 21:05 to 21:15: the whole arch with the moon above its left shoulder. Zoom back to 200 to 280 mm.",
+                "VIDEO: lock off at 400 mm and record one clip from 20:45 to 21:05. Use 25p at 1/50 s to avoid "
+                "flicker from the bridge lights.",
+                "Low buildings at Walsh Bay hide the first few minutes, so expect to see the moon from about 20:47.",
+                "WEATHER BACKUP, Sat 26 Dec: Illoura Reserve, Weston Street, Balmain East. Moonrise 22:17, on the arch "
+                "at 22:44, moon 91% lit and the sky fully dark. Pin: " + gmaps(-33.85836, 151.19618) + " "
+                "Find a gap between the trees in daylight.",
+                "Skip Fri 25 Dec from this pin: moonrise is 21:33 and the line moves.",
+                "If both nights fail, the Fri 22 Jan 2027 supermoon in this feed is almost the same size and rises at sunset."],
+         framing=["Moon dominant: FE 70-200mm F2.8 GM OSS II with the 2x teleconverter at 400 mm (f/5.6). The moon fills "
+                  "about 16% of the frame height.",
+                  "Tripod low and out of the wind, OSS off, 2 s timer or remote.",
+                  "Manual starting points, adjust from the histogram. Moon: f/8, 1/125 s, ISO 400. "
+                  "Bridge and sky: f/8, 1 s, ISO 400, from the same tripod position. Blend the two.",
+                  "The moon brightens fast as it climbs. Shorten the moon exposure by about one stop by 21:10."],
+         phase_source="Full moon time and distance: computed with JPL DE421, matches Sky at Night Magazine and Star Walk.",
+         alarms=[("-PT3H", "Cloud check. Go only if more than 75% clear: Christmas Eve supermoon"),
+                 ("-PT30M", "Leave now for Pirrama Park, Pyrmont")]),
     dict(evening=date(2027, 1, 22), vp="Barangaroo Reserve", lm="Sydney Harbour Bridge",
          title="Supermoon on the arch (self guided)",
          what="The January supermoon, the closest full moon of 2027, rising behind the Harbour Bridge and "
@@ -254,8 +288,9 @@ def build():
         end = b["t"] + timedelta(minutes=30)
         weekday = p["evening"].weekday() < 5
 
-        st, st_note = TIDE[p["vp"]]
-        tide_lines = [""] + TD.section(st, st_note, b["t"] - timedelta(minutes=45), b["t"] + timedelta(minutes=30),
+        # Tide tables cover 2027 only. Harbour promenades do not need them.
+        st, st_note = TIDE.get(p["vp"], (None, None))
+        tide_lines = [] if st is None else [""] + TD.section(st, st_note, b["t"] - timedelta(minutes=45), b["t"] + timedelta(minutes=30),
                                        at=b["t"], label="alignment",
                                        rock=p["vp"] in ("Norah Head Rock Pool", "Black Beach, Kiama"))
         desc = "\n".join([
@@ -263,7 +298,7 @@ def build():
             f"Target: moon centred on {l['target']}.",
             "",
             "WHEN (Sydney time)",
-            f"{p['evening']:%A %d %B %Y}" + ("  (work day)" if weekday else ""),
+            f"{p['evening']:%A %d %B %Y}" + ("  " + p["day_note"] if p.get("day_note") else "  (work day)" if weekday else ""),
             f"Full moon: {fm:%a %d %b %H:%M}. Moon {illum:.0f}% lit at the alignment.",
             *([p["supermoon"]] if p.get("supermoon") else []),
             f"Sunset {A.fmt(n['sunset'])}{civil_txt}",
@@ -309,17 +344,18 @@ def build():
             "Heights are approximate. Fine tune by a few metres on the day.",
             "",
             "SOURCES",
-            "Moon phases: US Naval Observatory 2027 table (aa.usno.navy.mil).",
+            p.get("phase_source", "Moon phases: US Naval Observatory 2027 table (aa.usno.navy.mil)."),
             "Moon and sun positions: computed with Skyfield and JPL DE421, with standard refraction.",
             "Coordinates: OpenStreetMap. Ground heights: SRTM 30 m via OpenTopoData.",
-            TD.BOM_NOTE,
+            *([TD.BOM_NOTE] if st else []),
         ])
         events.append(dict(
             uid=f"fullmoon2027-{p['evening']:%Y%m%d}@akumarau",
             start=start, end=end,
             summary=f"Full Moon · {p['lm']} from {p['vp']} · {p['title']}",
             location=v["place"], geo=cam, url=gmaps(*cam),
-            description=desc, category="Astrophotography"))
+            description=desc, category="Astrophotography",
+            own_alarms=bool(p.get("alarms")), alarms=p.get("alarms", [])))
         print(f"{p['evening']}  {p['lm']:22s} from {p['vp']:26s} align {A.fmt(b['t'])} alt {b['alt']:.1f} "
               f"az {b['az']:.1f} pin {cam[0]:.5f},{cam[1]:.5f} ({b['off']:.0f} m) D {d_cam:.0f} m")
     path = write_calendar("full-moon-2027.ics", "Full Moon 2027", "Astro · Full Moon 2027", events)

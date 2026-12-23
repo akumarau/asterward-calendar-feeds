@@ -25,8 +25,98 @@ TZNAME:AEDT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:fullmoon2027-20261224@akumarau
+DTSTAMP:20261223T025401Z
+DTSTART;TZID=Australia/Sydney:20261224T201700
+DTEND;TZID=Australia/Sydney:20261224T213200
+SUMMARY:Full Moon · Sydney Harbour Bridge from Pirrama Park · Christmas E
+ ve supermoon through the arch
+LOCATION:Pirrama Park\, Pirrama Road\, Pyrmont NSW 2009
+GEO:-33.86329;151.19262
+URL:https://www.google.com/maps/search/?api=1&query=-33.86329,151.19262
+DESCRIPTION:WHAT: The biggest full moon of 2026 rising just left of the sou
+ th pylons\, climbing through the steelwork of the Harbour Bridge and reach
+ ing the top of the arch in deep blue twilight\, seen across the water from
+  Pyrmont.\nTarget: moon centred on the top of the arch.\n\nWHEN (Sydney ti
+ me)\nThursday 24 December 2026  (Christmas Eve)\nFull moon: Thu 24 Dec 12:
+ 28. Moon 100% lit at the alignment.\nSupermoon: about 356\,700 km centre t
+ o centre\, the closest full moon since January 2018.\nSunset 20:06 · civi
+ l twilight ends 20:36\nMoonrise 20:38 at azimuth 57° ENE (sea level horiz
+ on).\nALIGNMENT 21:02: moon altitude 3.6°\, azimuth 53.5°.\nArrive by 20
+ :17. The moon moves about one diameter every 2 to 3 minutes\, so shoot fro
+ m 10 minutes before to 10 minutes after.\n\nMOON TRACK\n20:38  altitude -0
+ .0°\, azimuth  56.8°\n20:43  altitude  0.7°\, azimuth  56.1°\n20:48  a
+ ltitude  1.4°\, azimuth  55.4°\n20:53  altitude  2.2°\, azimuth  54.7°
+ \n20:58  altitude  3.0°\, azimuth  54.0°\n21:03  altitude  3.7°\, azimu
+ th  53.3°  << alignment\n21:08  altitude  4.5°\, azimuth  52.6°\n21:13 
+  altitude  5.3°\, azimuth  51.9°\n\nCAMERA POSITION\nExact alignment pin
+ : https://www.google.com/maps/search/?api=1&query=-33.86329\,151.19262\nNa
+ med spot: Pirrama Park\, Pirrama Road\, Pyrmont NSW 2009 (15 m from the ex
+ act pin). https://www.google.com/maps/search/?api=1&query=-33.86321\,151.1
+ 9275\nSubject pin (Sydney Harbour Bridge): https://www.google.com/maps/sea
+ rch/?api=1&query=-33.85212\,151.21078\nFrom the exact pin\, Sydney Harbour
+  Bridge is 2087 m away on bearing 53.5°.\nFrom the named spot it is on be
+ aring 53.5°\, so there the moon passes 0.0° left of the target. Walk tow
+ ard the exact pin to close the gap.\nStraight line from Neutral Bay: about
+  4 km.\n\nFRAMING (Sony A1)\nSydney Harbour Bridge spans about 3.7° tall 
+ from here. The moon is 0.52° wide\, about 19 m across at this distance.\n
+ Landmark filling 60% of the frame height: FE 70-200mm F2.8 GM OSS II with 
+ the 2x teleconverter at about 220 mm (f/5.6).\nMoon dominant: FE 70-200mm 
+ F2.8 GM OSS II with the 2x teleconverter at 400 mm (f/5.6). The moon fills
+  about 16% of the frame height.\nTripod low and out of the wind\, OSS off\
+ , 2 s timer or remote.\nManual starting points\, adjust from the histogram
+ . Moon: f/8\, 1/125 s\, ISO 400. Bridge and sky: f/8\, 1 s\, ISO 400\, fro
+ m the same tripod position. Blend the two.\nThe moon brightens fast as it 
+ climbs. Shorten the moon exposure by about one stop by 21:10.\n\nFIELD NOT
+ ES\n- GO OR NO GO: check the cloud at 17:30. Go only if more than 75% of t
+ he sky is clear\, with a clear strip low in the east north east.\n- Parkin
+ g: street bays on Pirrama Road\, about 55 m from the pin along a paved pro
+ menade. Parts of the street are 2P ticket\, so read the sign. Fallback: Jo
+ nes Bay Wharf car park\, 17 to 23 Pirrama Road.\n- SHOT 1\, 20:47 to 20:58
+ : the moon low and orange\, sitting on the deck and then inside the arch s
+ teelwork. Use 400 mm. This is the frame to prioritise.\n- SHOT 2\, 21:02: 
+ the moon on the crown of the arch. Use 400 mm.\n- SHOT 3\, 21:05 to 21:15:
+  the whole arch with the moon above its left shoulder. Zoom back to 200 to
+  280 mm.\n- VIDEO: lock off at 400 mm and record one clip from 20:45 to 21
+ :05. Use 25p at 1/50 s to avoid flicker from the bridge lights.\n- Low bui
+ ldings at Walsh Bay hide the first few minutes\, so expect to see the moon
+  from about 20:47.\n- WEATHER BACKUP\, Sat 26 Dec: Illoura Reserve\, Westo
+ n Street\, Balmain East. Moonrise 22:17\, on the arch at 22:44\, moon 91% 
+ lit and the sky fully dark. Pin: https://www.google.com/maps/search/?api=1
+ &query=-33.85836\,151.19618 Find a gap between the trees in daylight.\n- S
+ kip Fri 25 Dec from this pin: moonrise is 21:33 and the line moves.\n- If 
+ both nights fail\, the Fri 22 Jan 2027 supermoon in this feed is almost th
+ e same size and rises at sunset.\n\nVERIFY BEFORE YOU GO\nTPE Web (camera 
+ pin\, subject pin\, alignment time): https://app.photoephemeris.com/?ll=-3
+ 3.86329\,151.19262&center=-33.86329\,151.19262&z=16&dt=2026-12-24T10%3A02%
+ 3A00.000Z&sll=-33.85212\,151.21078&fovb=53.5&fovhfov=9.15&fovvfov=6.12&fov
+ d=2087&fovo=l&fovov=1\nIn TPE\, set the secondary height to about 134 m ab
+ ove ground to check the geodetics line.\nPhotoPills: Planner > red pin on 
+ the camera pin\, black pin on the subject > Find > Moon\, elevation 3.6° 
+ > confirm the date. Use the AR view on site.\nHeights are approximate. Fin
+ e tune by a few metres on the day.\n\nSOURCES\nFull moon time and distance
+ : computed with JPL DE421\, matches Sky at Night Magazine and Star Walk.\n
+ Moon and sun positions: computed with Skyfield and JPL DE421\, with standa
+ rd refraction.\nCoordinates: OpenStreetMap. Ground heights: SRTM 30 m via 
+ OpenTopoData.
+CATEGORIES:Astrophotography
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT3H
+DESCRIPTION:Cloud check. Go only if more than 75% clear: Christmas Eve supe
+ rmoon
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Leave now for Pirrama Park\, Pyrmont
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fullmoon2027-20270122@akumarau
-DTSTAMP:20261104T043339Z
+DTSTAMP:20261223T025401Z
 DTSTART;TZID=Australia/Sydney:20270122T195900
 DTEND;TZID=Australia/Sydney:20270122T211400
 SUMMARY:Full Moon · Sydney Harbour Bridge from Barangaroo Reserve · Super
@@ -121,7 +211,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fullmoon2027-20270221@akumarau
-DTSTAMP:20261104T043339Z
+DTSTAMP:20261223T025401Z
 DTSTART;TZID=Australia/Sydney:20270221T190700
 DTEND;TZID=Australia/Sydney:20270221T202200
 SUMMARY:Full Moon · Nobbys Lighthouse from Stockton foreshore · Moonrise 
@@ -204,7 +294,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fullmoon2027-20270322@akumarau
-DTSTAMP:20261104T043339Z
+DTSTAMP:20261223T025401Z
 DTSTART;TZID=Australia/Sydney:20270322T180100
 DTEND;TZID=Australia/Sydney:20270322T191600
 SUMMARY:Full Moon · Barrenjoey Lighthouse from West Head Lookout · Moonri
@@ -286,7 +376,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fullmoon2027-20270421@akumarau
-DTSTAMP:20261104T043339Z
+DTSTAMP:20261223T025401Z
 DTSTART;TZID=Australia/Sydney:20270421T165100
 DTEND;TZID=Australia/Sydney:20270421T180600
 SUMMARY:Full Moon · Kiama Lighthouse from Black Beach\, Kiama · Moon on t
@@ -371,7 +461,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fullmoon2027-20270520@akumarau
-DTSTAMP:20261104T043339Z
+DTSTAMP:20261223T025401Z
 DTSTART;TZID=Australia/Sydney:20270520T164300
 DTEND;TZID=Australia/Sydney:20270520T175800
 SUMMARY:Full Moon · Sydney Harbour Bridge from Blues Point Reserve · Moon
@@ -454,7 +544,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fullmoon2027-20270718@akumarau
-DTSTAMP:20261104T043339Z
+DTSTAMP:20261223T025401Z
 DTSTART;TZID=Australia/Sydney:20270718T161500
 DTEND;TZID=Australia/Sydney:20270718T173000
 SUMMARY:Full Moon · Norah Head Lighthouse from Norah Head Rock Pool · Moo
@@ -537,7 +627,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fullmoon2027-20270816@akumarau
-DTSTAMP:20261104T043339Z
+DTSTAMP:20261223T025401Z
 DTSTART;TZID=Australia/Sydney:20270816T163900
 DTEND;TZID=Australia/Sydney:20270816T175400
 SUMMARY:Full Moon · Sydney Harbour Bridge from Blues Point Reserve · Moon
@@ -620,7 +710,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fullmoon2027-20270916@akumarau
-DTSTAMP:20261104T043339Z
+DTSTAMP:20261223T025401Z
 DTSTART;TZID=Australia/Sydney:20270916T172700
 DTEND;TZID=Australia/Sydney:20270916T184200
 SUMMARY:Full Moon · Nobbys Lighthouse from Stockton foreshore · Spring mo
@@ -701,7 +791,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fullmoon2027-20271016@akumarau
-DTSTAMP:20261104T043339Z
+DTSTAMP:20261223T025401Z
 DTSTART;TZID=Australia/Sydney:20271016T192100
 DTEND;TZID=Australia/Sydney:20271016T203600
 SUMMARY:Full Moon · Crookhaven Lighthouse from Orient Point · Moonrise be
@@ -782,7 +872,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fullmoon2027-20271114@akumarau
-DTSTAMP:20261104T043339Z
+DTSTAMP:20261223T025401Z
 DTSTART;TZID=Australia/Sydney:20271114T200000
 DTEND;TZID=Australia/Sydney:20271114T211500
 SUMMARY:Full Moon · Anzac Bridge from Bicentennial Park\, Glebe · Late sp
@@ -862,7 +952,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fullmoon2027-20271213@akumarau
-DTSTAMP:20261104T043339Z
+DTSTAMP:20261223T025401Z
 DTSTART;TZID=Australia/Sydney:20271213T192400
 DTEND;TZID=Australia/Sydney:20271213T203900
 SUMMARY:Full Moon · Kiama Lighthouse from Kiama Surf Beach · Summer moonr
